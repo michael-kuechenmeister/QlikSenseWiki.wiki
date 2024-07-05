@@ -9,21 +9,30 @@ Ein Balkendiagramm ist ein Diagramm, das Daten mit rechteckigen Balken darstellt
 - Anzahl der verkauften Einheiten pro Region
 - Durchschnittliche Bewertung von Produkten
 
-## Erstellung eines Balkendiagramms in QlikSense
+## Erstellung eines Balkendiagramms
 
-### Schritt 1: Daten vorbereiten
-Stelle sicher, dass deine Daten die Kategorien und die entsprechenden Werte enthalten, die du visualisieren möchtest.
-
-### Schritt 2: Diagramm hinzufügen
+### Schritt 1: Diagramm hinzufügen
 1. Gehe in den Arbeitsblattmodus und wähle "Diagramm hinzufügen".
 2. Wähle "Balkendiagramm" aus der Liste der verfügbaren Diagramme.
 
-### Schritt 3: Daten zuweisen
+### Schritt 2: Daten zuweisen
 1. Ziehe die Dimension (Kategorie) in den Bereich "Dimensionen".
 2. Ziehe die Kennzahl (Wert) in den Bereich "Kennzahlen".
 
-### Schritt 4: Diagramm konfigurieren
-- Passe die Achsenbeschriftungen, Farben und andere visuelle Einstellungen nach Bedarf an.
+### Schritt 3: Diagramm konfigurieren
+Unter Darstellung im Eigenschaftsfenster sind mehrere Designoptionen verfügbar.
+
+Klicken Sie auf Design unter Darstellung > Präsentation, um das Design des Diagramms weiter anzupassen. Das Designfenster enthält mehrere Abschnitte auf den Registerkarten Allgemein und Diagramm.
+
+## Anpassen des Textes
+...
+
+## Anpassen des Hintergrundes
+...
+
+## Anpassen des Balkensegmentumrisses und der Balkenbreite
+...
+
 
 ### Video-Tutorial
 [![Schau dir das Video auf YouTube an](https://img.youtube.com/vi/p0IwZnDQzkk/0.jpg)](https://www.youtube.com/watch?v=p0IwZnDQzkk)
