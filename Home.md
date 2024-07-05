@@ -4,6 +4,6 @@ Willkommen im QlikSense Diagrammtypen-Wiki! Hier findest du Informationen und Tu
 
 ## Verfügbare Diagrammtypen
 
-- [Balkendiagramm](Balkendiagramm.md)
+- [Balkendiagramm](Balkendiagramm)
 
 Klicke auf einen Diagrammtyp, um mehr darüber zu erfahren.
