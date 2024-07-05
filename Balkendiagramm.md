@@ -30,3 +30,8 @@ Stelle sicher, dass deine Daten die Kategorien und die entsprechenden Werte enth
 ## Weitere Ressourcen
 - [QlikSense Balkendiagramm-Dokumentation](https://help.qlik.com/de-DE/sense/November2020/Subsystems/Hub/Content/Sense_Hub/ChartTypes/BarChart/bar-chart.htm)
 - [QlikSense Community Forum](https://community.qlik.com/t5/Qlik-Sense/ct-p/qlik-sense)
+
+## Weiterführende Diagrammtypen
+
+- [Vorheriges: Kuchendiagramm](Kuchendiagramm)
+- [Nächstes: Liniendiagramm](Liniendiagramm)
