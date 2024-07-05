@@ -11,6 +11,9 @@ Ein Balkendiagramm ist ein Diagramm, das Daten mit rechteckigen Balken darstellt
 
 ## Erstellung eines Balkendiagramms
 
+### Video-Tutorial
+[![Schau dir das Video auf YouTube an](https://img.youtube.com/vi/p0IwZnDQzkk/0.jpg)](https://www.youtube.com/watch?v=p0IwZnDQzkk)
+
 ### Schritt 1: Diagramm hinzufügen
 1. Gehe in den Arbeitsblattmodus und wähle "Diagramm hinzufügen".
 2. Wähle "Balkendiagramm" aus der Liste der verfügbaren Diagramme.
@@ -24,18 +27,14 @@ Unter Darstellung im Eigenschaftsfenster sind mehrere Designoptionen verfügbar.
 
 Klicken Sie auf Design unter Darstellung > Präsentation, um das Design des Diagramms weiter anzupassen. Das Designfenster enthält mehrere Abschnitte auf den Registerkarten Allgemein und Diagramm.
 
-## Anpassen des Textes
+#### Anpassen des Textes
 ...
 
-## Anpassen des Hintergrundes
+#### Anpassen des Hintergrundes
 ...
 
-## Anpassen des Balkensegmentumrisses und der Balkenbreite
+#### Anpassen des Balkensegmentumrisses und der Balkenbreite
 ...
-
-
-### Video-Tutorial
-[![Schau dir das Video auf YouTube an](https://img.youtube.com/vi/p0IwZnDQzkk/0.jpg)](https://www.youtube.com/watch?v=p0IwZnDQzkk)
 
 ## Weitere Ressourcen
 - [QlikSense Balkendiagramm-Dokumentation](https://help.qlik.com/de-DE/sense/November2020/Subsystems/Hub/Content/Sense_Hub/ChartTypes/BarChart/bar-chart.htm)
