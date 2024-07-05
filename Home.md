@@ -5,13 +5,5 @@ Willkommen im QlikSense Diagrammtypen-Wiki! Hier findest du Informationen und Tu
 ## Verfügbare Diagrammtypen
 
 - [Balkendiagramm](#balkendiagramm)
-- [Liniendiagramm](#liniendiagramm)
-- [Kuchendiagramm](#kuchendiagramm)
-- [Punktdiagramm](#punktdiagramm)
-- [Tachometer-Diagramm](#tachometer-diagramm)
-- [Pivot-Tabelle](#pivot-tabelle)
-- [Streudiagramm](#streudiagramm)
-- [Boxplot](#boxplot)
-- [Karten](#karten)
 
 Klicke auf einen Diagrammtyp, um mehr darüber zu erfahren.
