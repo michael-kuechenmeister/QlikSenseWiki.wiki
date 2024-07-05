@@ -41,4 +41,4 @@ Klicken Sie auf Design unter Darstellung > Präsentation, um das Design des Diag
 - [QlikSense Community Forum](https://community.qlik.com/t5/Qlik-Sense/ct-p/qlik-sense)
 
 ## Weiterführende Diagrammtypen
-- [Nächstes: Liniendiagramm](Kuchendiagramm)
+- [Nächstes: Kuchendiagramm](Kuchendiagramm)
