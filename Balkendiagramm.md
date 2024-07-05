@@ -1,7 +1,8 @@
 # Balkendiagramm
 
-## Einführung
-Ein Balkendiagramm ist ein Diagramm, das Daten mit rechteckigen Balken darstellt, deren Länge proportional zu den dargestellten Werten ist. Es wird oft verwendet, um Vergleiche zwischen verschiedenen Kategorien zu zeigen.
+![](https://help.qlik.com/de-DE/sense/May2024/Subsystems/Hub/Content/Resources/Images/ui_gen_BarChart.png)
+
+Das Balkendiagramm eignet sich zum Vergleich mehrerer Werte. Die Dimensions-Achse zeigt die Kategorieelemente, die verglichen werden; die Kennzahl-Achse zeigt den Wert für jedes Kategorieelement.
 
 ## Anwendungsbeispiele
 - Umsatz nach Produktkategorie
