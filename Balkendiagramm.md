@@ -25,7 +25,7 @@ Stelle sicher, dass deine Daten die Kategorien und die entsprechenden Werte enth
 - Passe die Achsenbeschriftungen, Farben und andere visuelle Einstellungen nach Bedarf an.
 
 ### Video-Tutorial
-[![Balkendiagramm Tutorial](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Balkendiagramm Tutorial](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=KwyqkOt6RJQ)
 *Einführung in die Erstellung eines Balkendiagramms in QlikSense*
 
 ## Weitere Ressourcen
