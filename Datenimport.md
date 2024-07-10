@@ -19,7 +19,7 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 2. Klicken Sie auf **"Neue App erstellen"**.
 3. Geben Sie Ihrer App einen Namen und klicken Sie auf **"Erstellen"**.
 
-![Neue App erstellen](https://example.com/screenshot1.png)
+![Neue App erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Datenimport.pdf)
 
 ### Schritt 2: Daten importieren
 
