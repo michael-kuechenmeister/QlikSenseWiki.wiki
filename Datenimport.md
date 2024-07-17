@@ -20,7 +20,7 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 3. Geben Sie Ihrer App einen Namen
 4. Klicken Sie auf **"Erstellen"**.
 
-![App erstellen](screenshot1.jpg)
+![App erstellen](Screenshots/Folie1.JPG)
 
 ### Schritt 2: Daten importieren
 
