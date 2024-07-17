@@ -28,7 +28,7 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 2. Wechseln Sie in den Dateimanager
 3. Klicken Sie auf **"Daten hinzufügen"**.
 
-![Daten hinzufügen](screenshot2.jpg)
+![Daten hinzufügen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie2.JPG)
 
 ### Schritt 3: Datenquelle auswählen
 
@@ -36,7 +36,7 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 2. Wählen Sie die Datei, die Sie importieren möchten (z.B. eine Excel- oder CSV-Datei).
 2. Nachdem die Datei ausgewählt wurde, klicken Sie auf **"Öffnen"**.
 
-![Datenquelle auswählen](screenshot3.png)
+![Datenquelle auswählen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie3.JPG)
 
 ### Schritt 4: Datenfelder überprüfen und anpassen
 
@@ -46,14 +46,14 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 4. Klicken Sie auf **"Weiter"**.
 5. Klicken Sie auf **"Daten laden"**.
 
-![Datenfelder überprüfen](screenshot4.png)
+![Datenfelder überprüfen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie4.JPG)
 
 ### Schritt 5: Daten visualisieren
 
 1. Wechseln Sie in den **"Arbeitsblatt"**-Modus.
 2. Erstellen Sie auf Ihrem Arbeitsblatt die ersten Diagramme und Visualisierungen basierend auf den importierten Daten.
 
-![Daten visualisieren](screenshot5.png)
+![Daten visualisieren](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie5.JPG)
 
 ## Tipps und Tricks
 
