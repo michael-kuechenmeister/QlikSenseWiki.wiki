@@ -17,39 +17,43 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 
 1. Melden Sie sich bei QlikSense an.
 2. Klicken Sie auf **"Neue App erstellen"**.
-3. Geben Sie Ihrer App einen Namen und klicken Sie auf **"Erstellen"**.
+3. Geben Sie Ihrer App einen Namen
+4. Klicken Sie auf **"Erstellen"**.
 
-![](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Datenimport.jpg)
+![App erstellen](screenshot1.jpg)
 
 ### Schritt 2: Daten importieren
 
 1. Öffnen Sie die neu erstellte App.
-2. Klicken Sie auf **"Daten hinzufügen"**.
-3. Wählen Sie **"Daten aus Dateien und anderen Quellen"**.
+2. Wechseln Sie in den Dateimanager
+3. Klicken Sie auf **"Daten hinzufügen"**.
 
-![Daten hinzufügen](https://example.com/screenshot2.png)
+![Daten hinzufügen](screenshot2.jpg)
 
 ### Schritt 3: Datenquelle auswählen
 
-1. Klicken Sie auf **"Durchsuchen"** und wählen Sie die Datei, die Sie importieren möchten (z.B. eine Excel- oder CSV-Datei).
+1. Klicken Sie in das Feld **"Daten an diese App hochladen"**
+2. Wählen Sie die Datei, die Sie importieren möchten (z.B. eine Excel- oder CSV-Datei).
 2. Nachdem die Datei ausgewählt wurde, klicken Sie auf **"Öffnen"**.
 
-![Datenquelle auswählen](https://example.com/screenshot3.png)
+![Datenquelle auswählen](screenshot3.png)
 
 ### Schritt 4: Datenfelder überprüfen und anpassen
 
-1. Überprüfen Sie die automatisch erkannten Datenfelder.
-2. Passen Sie bei Bedarf die Feldnamen oder Datentypen an.
-3. Klicken Sie auf **"Laden und schließen"**.
+1. Überprüfen Sie die automatisch erkannten Datenfelder auf ihre Korrektheit.
+2. Ändern Sie bei Bedarf das Dateiformat, passen Sie die automatische Feldnamenerkennung an oder ändern Sie die Größe des Headers (Anzahl der Zeilen, die von Spaltenüberschriften belegt sind)
+3. Benennen Sie bei Bedarf die Feldnamen um
+4. Klicken Sie auf **"Weiter"**.
+5. Klicken Sie auf **"Daten laden"**.
 
-![Datenfelder überprüfen](https://example.com/screenshot4.png)
+![Datenfelder überprüfen](screenshot4.png)
 
 ### Schritt 5: Daten visualisieren
 
-1. Wechseln Sie in den **"Analyse"**-Modus.
-2. Erstellen Sie Ihre ersten Diagramme und Visualisierungen basierend auf den importierten Daten.
+1. Wechseln Sie in den **"Arbeitsblatt"**-Modus.
+2. Erstellen Sie auf Ihrem Arbeitsblatt die ersten Diagramme und Visualisierungen basierend auf den importierten Daten.
 
-![Daten visualisieren](https://example.com/screenshot5.png)
+![Daten visualisieren](screenshot5.png)
 
 ## Tipps und Tricks
 
