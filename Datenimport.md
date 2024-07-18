@@ -47,12 +47,14 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 5. Klicken Sie auf **"Daten laden"**.
 
 ![Datenfelder überprüfen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie4.JPG)
-![Daten visualisieren](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie5.JPG)
+![Daten einlesen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie5.JPG)
 
 ### Schritt 5: Daten visualisieren
 
 1. Wechseln Sie in den **"Arbeitsblatt"**-Modus.
 2. Erstellen Sie auf Ihrem Arbeitsblatt die ersten Diagramme und Visualisierungen basierend auf den importierten Daten.
+
+![Daten visualisieren](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie6.JPG)
 
 ## Tipps und Tricks
 
