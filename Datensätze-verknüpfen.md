@@ -14,7 +14,7 @@ Bevor Sie mit dem Verknüpfen von Datensätzen beginnen, stellen Sie bitte siche
 ### Schritt 1: Daten importieren
 
 1. Melden Sie sich bei QlikSense an und öffnen Sie Ihre App.
-2. Importieren Sie die ersten Datenquellen wie in der Anleitung zum [Datenimport](Datenimport)beschrieben.
+2. Importieren Sie die ersten Datenquellen wie in der Anleitung zum [Datenimport](Datenimport) beschrieben.
 3. Wiederholen Sie den Vorgang für alle weiteren Datensätze, die Sie verknüpfen möchten.
 
 ![Daten hinzufügen](https://example.com/screenshot1.png)
