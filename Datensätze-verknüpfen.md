@@ -28,7 +28,7 @@ Bevor Sie mit dem Verknüpfen von Datensätzen beginnen, stellen Sie bitte siche
 
 1. Ziehen Sie die Tabellenfelder, die Sie verknüpfen möchten, aufeinander. Es wird ein Indikator erscheinen, der Ihnen abgibt, wie gut die Tabellen miteinander verknüpfbar sind. Grün = gut, Rot = schlecht
 
-![Datensätze verknüpfen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie7.JPG)
+![Datensätze verknüpfen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie8.JPG)
 
 ### Schritt 4: Verknüpfung überprüfen und anpassen
 
@@ -40,8 +40,8 @@ Bevor Sie mit dem Verknüpfen von Datensätzen beginnen, stellen Sie bitte siche
 6. Geben Sie Ihrer Verknüpfung einen Namen
 7. Führen Sie die Verknüpfung aus.
 
-![Verknüpfung überprüfen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie8.JPG)
-![Verknüpfung anpassen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie8.JPG)
+![Verknüpfung überprüfen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie9.JPG)
+![Verknüpfung anpassen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie10.JPG)
 
 ### Schritt 5: Verknüpfte Daten analysieren
 
