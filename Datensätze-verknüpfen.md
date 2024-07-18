@@ -32,21 +32,20 @@ Bevor Sie mit dem Verknüpfen von Datensätzen beginnen, stellen Sie bitte siche
 
 ### Schritt 4: Verknüpfung überprüfen und anpassen
 
-1. Überprüfen Sie die Verknüpfungen, die QlikSense automatisch erstellt hat.
-2. Stellen Sie sicher, dass die richtigen Felder verknüpft sind.
-3. Passen Sie bei Bedarf die Verknüpfung an, indem Sie auf die erzeugte Verknüpfung klicken.
-4. Klicken Sie auf **"Benutzerdefinierte Verknüpfung"**
-5. Wählen Sie Ihre Felder aus beiden Tabellen, die Sie miteinander verknüpfen möchten.
-6. Der Indikator zeigt Ihnen, wie gut die gewählten Felder miteinander verknüpfbar sind. Grün = gut, Rot = schlecht.
-7. Geben Sie Ihrer Verknüpfung einen Namen
-8. Führen Sie die Verknüpfung aus.
+1. Überprüfen Sie die Verknüpfungen, die QlikSense automatisch erstellt hat und stellen Sie sicher, dass die richtigen Felder verknüpft sind.
+2. Passen Sie bei Bedarf die Verknüpfung an, indem Sie auf die erzeugte Verknüpfung klicken.
+3. Klicken Sie auf **"Benutzerdefinierte Verknüpfung"**
+4. Wählen Sie Ihre Felder aus beiden Tabellen, die Sie miteinander verknüpfen möchten.
+5. Der Indikator zeigt Ihnen, wie gut die gewählten Felder miteinander verknüpfbar sind. Grün = gut, Rot = schlecht.
+6. Geben Sie Ihrer Verknüpfung einen Namen
+7. Führen Sie die Verknüpfung aus.
 
 
 ![Verknüpfung überprüfen](https://example.com/screenshot4.png)
 
 ### Schritt 5: Verknüpfte Daten analysieren
 
-1. Wechseln Sie in den **"Analyse"**-Modus.
+1. Wechseln Sie in den **"Arbeitsblatt"**-Modus.
 2. Erstellen Sie Ihre Diagramme und Visualisierungen basierend auf den verknüpften Datensätzen.
 
 ![Verknüpfte Daten analysieren](https://example.com/screenshot5.png)
@@ -73,6 +72,6 @@ Bevor Sie mit dem Verknüpfen von Datensätzen beginnen, stellen Sie bitte siche
 
 ## Schlussbemerkung
 
-Das Verknüpfen von Datensätzen in QlikSense ermöglicht es Ihnen, umfangreiche und detaillierte Analysen durchzuführen. Indem Sie Daten aus verschiedenen Quellen zusammenführen, können Sie tiefere Einblicke gewinnen und fundierte Entscheidungen treffen. Sollten Sie Fragen oder Probleme haben, steht Ihnen unser Support-Team gerne zur Verfügung.
+Das Verknüpfen von Datensätzen in QlikSense ermöglicht es Ihnen, umfangreiche und detaillierte Analysen durchzuführen. Indem Sie Daten aus verschiedenen Quellen zusammenführen, können Sie tiefere Einblicke gewinnen und fundierte Entscheidungen treffen.
 
 Viel Erfolg bei der Arbeit mit Ihren verknüpften Daten in QlikSense!
