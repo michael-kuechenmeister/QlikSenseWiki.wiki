@@ -7,9 +7,9 @@ Um mit QlikSense arbeiten zu können, müssen Sie zunächst Ihre Daten in das Sy
 
 Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folgendes haben:
 
-- Zugriff auf QlikSense
-- Eine oder mehrere Datenquellen (z.B. Excel-Dateien, CSV-Dateien)
-- Grundkenntnisse in der Navigation von QlikSense
+- Zugriff auf QlikSense.
+- Eine oder mehrere Datenquellen (z.B. Excel-Dateien, CSV-Dateien).
+- Grundkenntnisse in der Navigation von QlikSense.
 
 ## Schritt-für-Schritt Anleitung
 
@@ -17,7 +17,7 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 
 1. Melden Sie sich bei QlikSense an.
 2. Klicken Sie auf **"Neue App erstellen"**.
-3. Geben Sie Ihrer App einen Namen
+3. Geben Sie Ihrer App einen Namen.
 4. Klicken Sie auf **"Erstellen"**.
 
 ![App erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie1.JPG)
@@ -25,14 +25,14 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 ### Schritt 2: Daten importieren
 
 1. Öffnen Sie die neu erstellte App.
-2. Wechseln Sie in den Dateimanager
+2. Wechseln Sie in den Dateimanager.
 3. Klicken Sie auf **"Daten hinzufügen"**.
 
 ![Daten hinzufügen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie2.JPG)
 
 ### Schritt 3: Datenquelle auswählen
 
-1. Klicken Sie in das Feld **"Daten an diese App hochladen"**
+1. Klicken Sie in das Feld **"Daten an diese App hochladen"**.
 2. Wählen Sie die Datei, die Sie importieren möchten (z.B. eine Excel- oder CSV-Datei).
 2. Nachdem die Datei ausgewählt wurde, klicken Sie auf **"Öffnen"**.
 
@@ -41,8 +41,8 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 ### Schritt 4: Datenfelder überprüfen und anpassen
 
 1. Überprüfen Sie die automatisch erkannten Datenfelder auf ihre Korrektheit.
-2. Ändern Sie bei Bedarf das Dateiformat, passen Sie die automatische Feldnamenerkennung an oder ändern Sie die Größe des Headers (Anzahl der Zeilen, die von Spaltenüberschriften belegt sind)
-3. Benennen Sie bei Bedarf die Feldnamen um
+2. Ändern Sie bei Bedarf das Dateiformat, passen Sie die automatische Feldnamenerkennung an oder ändern Sie die Größe des Headers (Anzahl der Zeilen, die von Spaltenüberschriften belegt sind).
+3. Benennen Sie bei Bedarf die Feldnamen um.
 4. Klicken Sie auf **"Weiter"**.
 5. Klicken Sie auf **"Daten laden"**.
 
