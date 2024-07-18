@@ -17,8 +17,6 @@ Bevor Sie mit dem Verknüpfen von Datensätzen beginnen, stellen Sie bitte siche
 2. Importieren Sie die ersten Datenquellen wie in der Anleitung zum [Datenimport](Datenimport) beschrieben.
 3. Wiederholen Sie den Vorgang für alle weiteren Datensätze, die Sie verknüpfen möchten.
 
-![Daten hinzufügen](https://example.com/screenshot1.png)
-
 ### Schritt 2: Datenmanager öffnen
 
 1. Klicken Sie auf **"Datenmanager"** in der Navigationsleiste.
@@ -28,16 +26,21 @@ Bevor Sie mit dem Verknüpfen von Datensätzen beginnen, stellen Sie bitte siche
 
 ### Schritt 3: Datensätze verknüpfen
 
-1. Im Datenmanager klicken Sie auf **"Tabellenansicht"**.
-2. Ziehen Sie die Tabellenfelder, die Sie verknüpfen möchten, aufeinander. Beispielsweise könnten Sie die **"Kundennummer"** aus Tabelle A mit der **"Kundennummer"** aus Tabelle B verknüpfen.
+1. Ziehen Sie die Tabellenfelder, die Sie verknüpfen möchten, aufeinander. Es wird ein Indikator erscheinen, der Ihnen abgibt, wie gut die Tabellen miteinander verknüpfbar sind. Grün = gut, Rot = schlecht
 
 ![Datensätze verknüpfen](https://example.com/screenshot3.png)
 
 ### Schritt 4: Verknüpfung überprüfen und anpassen
 
 1. Überprüfen Sie die Verknüpfungen, die QlikSense automatisch erstellt hat.
-2. Stellen Sie sicher, dass die richtigen Felder verknüpft sind und die Beziehung (z.B. 1:1, 1:n) korrekt ist.
-3. Passen Sie bei Bedarf die Verknüpfung an, indem Sie die Felder neu zuordnen oder Filter hinzufügen.
+2. Stellen Sie sicher, dass die richtigen Felder verknüpft sind.
+3. Passen Sie bei Bedarf die Verknüpfung an, indem Sie auf die erzeugte Verknüpfung klicken.
+4. Klicken Sie auf **"Benutzerdefinierte Verknüpfung"**
+5. Wählen Sie Ihre Felder aus beiden Tabellen, die Sie miteinander verknüpfen möchten.
+6. Der Indikator zeigt Ihnen, wie gut die gewählten Felder miteinander verknüpfbar sind. Grün = gut, Rot = schlecht.
+7. Geben Sie Ihrer Verknüpfung einen Namen
+8. Führen Sie die Verknüpfung aus.
+
 
 ![Verknüpfung überprüfen](https://example.com/screenshot4.png)
 
