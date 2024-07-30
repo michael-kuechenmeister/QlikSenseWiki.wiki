@@ -1,10 +1,10 @@
 Willkommen in unserer Anleitung zur Erstellung von Datensätzen für QlikSense! 
 
-Um den Import und die Visualisierung Ihrer Daten in QlikSense zu erleichtern, sollten diese in einem geeigneten Format vorliegen. 
-Im Folgenden werden Ihnen die Vorraussetzungen sowie der Aufbau einer einfachen Datenstruktur beschrieben. 
+Im Folgenden werden Ihnen die Voraussetzungen sowie der Aufbau einer einfachen Datenstruktur beschrieben. 
 
-# Vorraussetzungen
-...
+# Voraussetzungen
+Um den Import und die Visualisierung Ihrer Daten in QlikSense zu erleichtern, sollten diese in einem geeigneten Format vorliegen.
+Beim Aufbau einer Datenstruktur werden einige Grundbegriffe vorausgesetzt, welche in dieser Anleitung erklärt werden.
 
 # Dateiformate
 Folgende Dateiformate werden aktuell unterstützt:
@@ -13,14 +13,74 @@ Folgende Dateiformate werden aktuell unterstützt:
 * _Hier weitere Formate einfügen_
 
 # Grundbegriffe
+Die Datenstruktur muss in Form einer Tabelle vorliegen. Dabei wird zwischen Dimensionen und Kennzahlen unterschieden.
+
 ## Felder
-_Hier Beschreibung einfügen_
+Felder können numerische oder alphanumerische Daten enthalten. 
 
 ## Dimensionen
-_Hier Beschreibung einfügen_
+Eine Dimension beschreibt die Gruppierung der Daten im Diagramm. Das kann beispielsweise eine Kategorie, Jahreszahl oder sonstige Gruppe sein.
 
 ## Kennzahlen
-_Hier Beschreibung einfügen_
+Eine Kennzahl bildet einen spezifischen Wert einer Statistik ab. Diese muss einer Dimension eindeutig zugewiesen werden können.
 
 # Aufbau einer Datenstruktur
-_Hier Excel Screenshot einfügen_
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
