@@ -24,6 +24,9 @@ Eine Dimension beschreibt die Gruppierung der Daten im Diagramm. Das kann beispi
 ## Kennzahlen
 Eine Kennzahl bildet einen spezifischen Wert einer Statistik ab. Diese muss einer Dimension eindeutig zugewiesen werden können.
 
+## Beispiel
+
+
 # Aufbau einer Datenstruktur
 
 
