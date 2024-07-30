@@ -30,6 +30,6 @@ Eine Kennzahl bildet einen spezifischen Wert einer Statistik ab. Diese muss eine
 Um einen neuen Datensatz zu erstellen, muss zunächst eine Datei in einem geeigneten Format angelegt werden. Im folgenden Beispiel wird eine Microsoft Excel Tabelle verwendet.
 
 ## Beispieltabelle
-![](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/jahresergebnisse.png)
+<img src="https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/jahresergebnisse.png" alt="image" width="300">
 
 Im oben stehenden Beispiel wurde ein einfacher Datensatz aus mehreren Dimensionen und Kennzahlen erstellt. Die Jahreszahlen sind als Dimensionen abgebildet, während die Jahresergebnisse als Kennzahlen definiert sind. 
