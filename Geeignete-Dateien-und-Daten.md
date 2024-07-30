@@ -24,66 +24,11 @@ Eine Dimension beschreibt die Gruppierung der Daten im Diagramm. Das kann beispi
 ## Kennzahlen
 Eine Kennzahl bildet einen spezifischen Wert einer Statistik ab. Diese muss einer Dimension eindeutig zugewiesen werden können.
 
-## Beispiel
+# Aufbau eines Datensatzes
 
+## Dateianlage
+Um einen neuen Datensatz zu erstellen, muss zunächst eine Datei in einem geeigneten Format angelegt werden. Im folgenden Beispiel wird eine Microsoft Excel Tabelle verwendet.
 
-# Aufbau einer Datenstruktur
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## Beispieltabelle
+![](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/jahresergebnisse.PNG)
+Im oben stehenden Beispiel wurde ein einfacher Datensatz aus mehreren Dimensionen und Kennzahlen erstellt. Die Jahreszahlen sind als Dimensionen abgebildet, während die Jahresergebnisse als Kennzahlen definiert sind. 
