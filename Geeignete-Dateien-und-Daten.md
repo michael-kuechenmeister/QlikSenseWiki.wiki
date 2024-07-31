@@ -33,3 +33,6 @@ Um einen neuen Datensatz zu erstellen, muss zunächst eine Datei in einem geeign
 <img src="https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/jahresergebnisse.png" alt="image" width="300">
 
 Im oben stehenden Beispiel wurde ein einfacher Datensatz aus mehreren Dimensionen und Kennzahlen erstellt. Die Jahreszahlen sind als Dimensionen abgebildet, während die Jahresergebnisse als Kennzahlen definiert sind. 
+
+# Schlussbemerkung
+Lorem ipsum
