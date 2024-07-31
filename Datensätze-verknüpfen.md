@@ -1,5 +1,3 @@
-# Verknüpfen von Datensätzen in QlikSense
-
 In dieser Anleitung erfahren Sie, wie Sie mehrere Datensätze in QlikSense verknüpfen können. Das Verknüpfen von Datensätzen ermöglicht es Ihnen, umfassendere Analysen durchzuführen, indem Sie Daten aus verschiedenen Quellen zusammenführen. Dies ist besonders nützlich, wenn Sie Daten aus verschiedenen Abteilungen oder Systemen kombinieren möchten.
 
 ## Voraussetzungen
