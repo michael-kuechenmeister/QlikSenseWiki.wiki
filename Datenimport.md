@@ -1,5 +1,3 @@
-# Datenimport in QlikSense
-
 Willkommen zu unserer Anleitung zum Datenimport in QlikSense! 
 Um mit QlikSense arbeiten zu können, müssen Sie zunächst Ihre Daten in das System importieren. Diese Anleitung zeigt Ihnen Schritt für Schritt, wie das funktioniert.
 
