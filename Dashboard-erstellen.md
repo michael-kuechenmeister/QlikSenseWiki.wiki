@@ -17,25 +17,23 @@ Bevor Sie mit der Erstellung eines Dashboards beginnen, stellen Sie bitte sicher
 1. Melden Sie sich bei QlikSense an.
 2. Öffnen Sie die App, in der Sie Ihre Datensätze importiert haben.
 
-![App öffnen](https://example.com/screenshot1.png)
+### Schritt 2: Ein neues Arbeitsblatt erstellen
 
-### Schritt 2: In den Analyse-Modus wechseln
+1. Klicken Sie auf **"Neues Blatt erstellen"**.
+2. Geben Sie Ihrem Arbeitsblatt einen Namen und drücken Sie **"Enter"**.
 
-1. Klicken Sie auf **"Analyse"** in der Navigationsleiste.
-2. Sie gelangen zur Arbeitsfläche, auf der Sie Ihr Dashboard erstellen können.
-
-![Analyse-Modus](https://example.com/screenshot2.png)
+![Neues Arbeitsblatt](https://example.com/screenshot3.png)
 
 ### Schritt 3: Ein neues Arbeitsblatt erstellen
 
-1. Klicken Sie auf **"Neues Arbeitsblatt"**.
-2. Geben Sie Ihrem Arbeitsblatt einen Namen und klicken Sie auf **"Erstellen"**.
+1. Klicken Sie auf **"Arbeitsblatt erstellen"**.
+2. Der Editorbereich wird sich nun öffnen.
 
 ![Neues Arbeitsblatt](https://example.com/screenshot3.png)
 
 ### Schritt 4: Diagramme und Visualisierungen hinzufügen
 
-1. Klicken Sie auf **"Diagramm hinzufügen"**.
+1. Klicken Sie auf **"Diagramme"**.
 2. Wählen Sie die Art des Diagramms aus, das Sie erstellen möchten (z.B. Balkendiagramm, Liniendiagramm, Kreisdiagramm).
 3. Ziehen Sie das Diagramm auf Ihr Arbeitsblatt.
 
@@ -44,25 +42,16 @@ Bevor Sie mit der Erstellung eines Dashboards beginnen, stellen Sie bitte sicher
 ### Schritt 5: Daten zu den Diagrammen hinzufügen
 
 1. Wählen Sie das Diagramm auf dem Arbeitsblatt aus.
-2. Klicken Sie auf **"Daten"** und wählen Sie die Felder aus, die Sie visualisieren möchten (z.B. Kundennummer, Bestellnummer, Betrag).
-3. Konfigurieren Sie die Achsen und legen Sie fest, wie die Daten angezeigt werden sollen.
+2. Fügen Sie eine neue Dimension hinzu (x-Achse)
+3. Fügen Sie eine neue Kennzahl hinzu (y-Achse)
+4. Geben Sie ihrem Diagramm einen Titel
 
 ![Daten hinzufügen](https://example.com/screenshot5.png)
 
 ### Schritt 6: Filter und Widgets hinzufügen
 
-1. Klicken Sie auf **"Filter"**, um Filter hinzuzufügen, mit denen Sie die angezeigten Daten dynamisch anpassen können.
+1. Ziehen Sie das **"Filterfenster"** in ihr Dashboard, um Filter hinzuzufügen, mit denen Sie die angezeigten Daten dynamisch anpassen können. Als Dimension muss die Spalte des Datensatzes angegeben werden, worüber Sie ihr Dashboard filtern möchten. Es besteht die Möglichkeit mehrere Filterfenster hinzuzufügen.
 2. Ziehen Sie Widgets wie Textfelder, Bilder oder KPIs (Key Performance Indicators) auf das Arbeitsblatt, um zusätzliche Informationen darzustellen.
-
-![Filter und Widgets](https://example.com/screenshot6.png)
-
-### Schritt 7: Dashboard anpassen und speichern
-
-1. Passen Sie das Layout Ihres Dashboards an, indem Sie die Größe und Position der Diagramme und Widgets ändern.
-2. Geben Sie Ihrem Dashboard einen aussagekräftigen Titel.
-3. Speichern Sie Ihr Dashboard.
-
-![Dashboard speichern](https://example.com/screenshot7.png)
 
 ## Tipps und Tricks
 
