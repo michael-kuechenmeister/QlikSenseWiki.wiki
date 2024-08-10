@@ -36,16 +36,6 @@ Bevor Sie beginnen, stellen Sie sicher, dass:
 1. **Bearbeitung beenden:** Klicken Sie auf "Bearbeitung fertig", um aus den Bearbeitungsmodus zu wechseln.
 2. **Interaktivität testen:** Klicken Sie auf die Balken, um zu sehen, wie das Diagramm interaktiv auf Ihre Datenfilter reagiert.
 
-## Häufige Probleme und Lösungen
-**1. Wie kann ich die Reihenfolge der Balken ändern?**
-- Unter "Sort" (Sortierung) können Sie festlegen, nach welchem Kriterium die Balken sortiert werden sollen (z.B. auf- oder absteigend nach Messwert oder Dimension).
-
-**2. Kann ich mehrere Messwerte in einem Balkendiagramm darstellen?**
-- Ja, Sie können zusätzliche Messwerte hinzufügen, indem Sie auf "Add measure" (Messwert hinzufügen) klicken. Die Balken werden dann entweder nebeneinander oder übereinander gestapelt angezeigt.
-
-**3. Wie ändere ich den Diagrammtyp, wenn ich mich für ein anderes Diagramm entscheide?**
-- Klicken Sie auf das Diagramm, und dann auf "Change visualization" (Visualisierung ändern) in der rechten Seitenleiste. Wählen Sie den gewünschten Diagrammtyp aus.
-
 ## Schlussbemerkung
 Herzlichen Glückwunsch! Sie haben erfolgreich Ihr erstes Balkendiagramm in QlikSense erstellt. Mit den in dieser Anleitung erlernten Grundlagen können Sie nun Balkendiagramme erstellen und anpassen, um Ihre Daten visuell darzustellen und wertvolle Einblicke zu gewinnen.
 
