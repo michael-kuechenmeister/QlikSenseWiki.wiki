@@ -22,14 +22,14 @@ Bevor Sie mit der Erstellung eines Dashboards beginnen, stellen Sie bitte sicher
 1. Klicken Sie auf **"Neues Blatt erstellen"**.
 2. Geben Sie Ihrem Arbeitsblatt einen Namen und drücken Sie **"Enter"**.
 
-![Neues Arbeitsblatt](https://example.com/screenshot3.png)
+![Arbeitsblatt erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie11.JPG)
 
 ### Schritt 3: Ein neues Arbeitsblatt erstellen
 
 1. Klicken Sie auf **"Arbeitsblatt erstellen"**.
 2. Der Editorbereich wird sich nun öffnen.
 
-![Neues Arbeitsblatt](https://example.com/screenshot3.png)
+![Arbeitsblatt erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie12.JPG)
 
 ### Schritt 4: Diagramme und Visualisierungen hinzufügen
 
@@ -37,7 +37,7 @@ Bevor Sie mit der Erstellung eines Dashboards beginnen, stellen Sie bitte sicher
 2. Wählen Sie die Art des Diagramms aus, das Sie erstellen möchten (z.B. Balkendiagramm, Liniendiagramm, Kreisdiagramm).
 3. Ziehen Sie das Diagramm auf Ihr Arbeitsblatt.
 
-![Diagramm hinzufügen](https://example.com/screenshot4.png)
+![Diagramme hinzufügen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie13.JPG)
 
 ### Schritt 5: Daten zu den Diagrammen hinzufügen
 
@@ -46,7 +46,7 @@ Bevor Sie mit der Erstellung eines Dashboards beginnen, stellen Sie bitte sicher
 3. Fügen Sie eine neue Kennzahl hinzu (y-Achse)
 4. Geben Sie ihrem Diagramm einen Titel
 
-![Daten hinzufügen](https://example.com/screenshot5.png)
+![Daten hinzufügen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie14.JPG)
 
 ### Schritt 6: Filter und Widgets hinzufügen
 
