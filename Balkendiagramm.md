@@ -8,33 +8,33 @@ Bevor Sie beginnen, stellen Sie sicher, dass:
 ## Schritt-für-Schritt Anleitung
 
 ### Schritt 1: Erstellen eines neuen Arbeitsblatts
-1. **Arbeitsblatt öffnen:** Gehen Sie in Ihrer App zur Registerkarte "Sheets" (Arbeitsblätter).
-2. **Neues Arbeitsblatt erstellen:** Klicken Sie auf "Create new sheet" (Neues Arbeitsblatt erstellen) und geben Sie dem Arbeitsblatt einen Namen, z.B. "Verkaufsanalyse".
+1. **Arbeitsblatt öffnen:** Gehen Sie in Ihrer App zur Registerkarte "Arbeitsblätter".
+2. **Neues Arbeitsblatt erstellen:** Klicken Sie auf "Neues Blatt erstellen" und geben Sie dem Arbeitsblatt einen Namen, z.B. "Verkaufsanalyse".
 3. **Arbeitsblatt öffnen:** Öffnen Sie das neue Arbeitsblatt durch Doppelklick.
 
 ### Schritt 2: Balkendiagramm hinzufügen
-1. **Visualisierungselement auswählen:** Klicken Sie auf das Symbol für Visualisierungen in der linken Seitenleiste.
-2. **Balkendiagramm auswählen:** Ziehen Sie das Balkendiagramm-Symbol (Bar chart) aus der Seitenleiste auf das Arbeitsblatt.
+1. **Diagrammauswahl öffnen:** Klicken Sie auf das Symbol für Diagramme in der linken Seitenleiste.
+2. **Balkendiagramm auswählen:** Ziehen Sie das Balkendiagramm-Symbol aus der Seitenleiste auf das Arbeitsblatt.
 
 ### Schritt 3: Datenfelder zuweisen
 1. **Dimension hinzufügen:**
-   - Klicken Sie auf "Add dimension" (Dimension hinzufügen).
+   - Klicken Sie auf "Dimension hinzufügen" (x-Achse).
    - Wählen Sie das Feld aus, das Sie als Kategorie verwenden möchten (z.B. "Produktkategorie" oder "Region").
-2. **Messwert hinzufügen:**
-   - Klicken Sie auf "Add measure" (Messwert hinzufügen).
+2. **Kennzahl hinzufügen:**
+   - Klicken Sie auf "Kennzahl hinzufügen" (y-Achse).
    - Wählen Sie das Feld aus, das die Werte darstellt, die Sie in den Balken vergleichen möchten (z.B. "Umsatz" oder "Menge").
-3. **Aggregation wählen:**
-   - QlikSense wendet standardmäßig eine Aggregation (z.B. Summe) auf den Messwert an. Sie können dies anpassen, indem Sie auf das Messwert-Feld klicken und eine andere Aggregation wie Durchschnitt, Minimum oder Maximum wählen.
+3. **Weitere Kennzahlen und Dimensionen hinzufügen:**
+   - Sie können an der rechten Seitenleiste unter dem Feld "Daten" weitere Dimensionen oder Kennzahlen zu ihrem Balkendiagramm hinzufügen.
 
 ### Schritt 4: Diagramm formatieren
-1. **Farben anpassen:** Klicken Sie auf "Appearance" (Aussehen) in der rechten Seitenleiste. Hier können Sie die Farben der Balken anpassen.
-2. **Achsen konfigurieren:** Unter "Axes" (Achsen) können Sie die Darstellung der x- und y-Achse anpassen, z.B. Beschriftungen hinzufügen oder die Achsenbeschriftungen drehen.
-3. **Beschriftungen und Titel:** Fügen Sie einen Diagrammtitel hinzu, indem Sie auf "Title & Labels" (Titel & Beschriftungen) klicken. Hier können Sie auch die Beschriftungen für die Achsen bearbeiten.
+1. **Farben anpassen:** Klicken Sie auf "Darstellung" in der rechten Seitenleiste und wechseln Sie in den Unterpunkt "Farben". 
+2. **Achsen konfigurieren:** Unter "X-Achse und Y-Achse" können Sie die Darstellung der x- und y-Achse anpassen, z.B. Beschriftungen hinzufügen oder die Achsenbeschriftungen drehen.
+3. **Designs:** Unter dem Punkt "Designs" können Sie bspw. die Ausrichtung der Bars anpassen und weitere Einstellungen vornehmen.
+4. **Titel:** Fügen Sie unter dem Punkt "Allgemein" einen Titel, Untertitel und/oder eine Fußnote für Ihr Diagramm hinzu.
 
 ### Schritt 5: Diagramm speichern und anzeigen
-1. **Speichern:** Klicken Sie auf das Speichersymbol, um Ihre Arbeit zu sichern.
-2. **Vorschau:** Vergrößern Sie das Diagramm, um eine Vorschau zu erhalten, wie es im fertigen Dashboard aussehen wird.
-3. **Interaktivität testen:** Klicken Sie auf die Balken, um zu sehen, wie das Diagramm interaktiv auf Ihre Datenfilter reagiert.
+1. **Bearbeitung beenden:** Klicken Sie auf "Bearbeitung fertig", um aus den Bearbeitungsmodus zu wechseln.
+2. **Interaktivität testen:** Klicken Sie auf die Balken, um zu sehen, wie das Diagramm interaktiv auf Ihre Datenfilter reagiert.
 
 ## Häufige Probleme und Lösungen
 **1. Wie kann ich die Reihenfolge der Balken ändern?**
