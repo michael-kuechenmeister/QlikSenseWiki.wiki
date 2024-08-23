@@ -15,10 +15,8 @@ Qlik Sense unterstützt verschiedene Dateiformate, die für den Import von Daten
 	•	.xlsx (Microsoft Excel)
 	•	.csv (Comma-Separated Values)
 	•	.txt (Textdateien mit Trennzeichen)
-	•	.qvd (QlikView Data)
-	•	.json (JavaScript Object Notation)
+	•	.qvd (QlikView Data) und .qvx (QlikView Exchange)
 	•	.xml (Extensible Markup Language)
-	•	.sql (SQL-Datenbanken)
 
 Achten Sie darauf, dass die Daten in diesen Formaten sauber und korrekt strukturiert sind, um eine reibungslose Integration in Qlik Sense zu gewährleisten.
 
