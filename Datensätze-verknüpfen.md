@@ -20,13 +20,13 @@ Bevor Sie mit dem Verknüpfen von Datensätzen beginnen, stellen Sie bitte siche
 1. Klicken Sie auf **"Datenmanager"** in der Navigationsleiste.
 2. Hier sehen Sie eine Übersicht aller importierten Datensätze.
 
-![Datenmanager öffnen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie7.JPG)
+![Datenmanager öffnen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datens%C3%A4tze_verkn%C3%BCpfen/Folie7.JPG)
 
 ### Schritt 3: Datensätze verknüpfen
 
 1. Ziehen Sie die Tabellenfelder, die Sie verknüpfen möchten, aufeinander. Es wird ein Indikator erscheinen, der Ihnen abgibt, wie gut die Tabellen miteinander verknüpfbar sind. Grün = gut, Rot = schlecht
 
-![Datensätze verknüpfen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie8.JPG)
+![Datensätze verknüpfen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datens%C3%A4tze_verkn%C3%BCpfen/Folie8.JPG)
 
 ### Schritt 4: Verknüpfung überprüfen und anpassen
 
@@ -38,15 +38,15 @@ Bevor Sie mit dem Verknüpfen von Datensätzen beginnen, stellen Sie bitte siche
 6. Geben Sie Ihrer Verknüpfung einen Namen
 7. Führen Sie die Verknüpfung aus.
 
-![Verknüpfung überprüfen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie9.JPG)
-![Verknüpfung anpassen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie10.JPG)
+![Verknüpfung überprüfen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datens%C3%A4tze_verkn%C3%BCpfen/Folie9.JPG)
+![Verknüpfung anpassen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datens%C3%A4tze_verkn%C3%BCpfen/Folie10.JPG)
 
 ### Schritt 5: Verknüpfte Daten analysieren
 
 1. Wechseln Sie in den **"Arbeitsblatt"**-Modus.
 2. Erstellen Sie Ihre Diagramme und Visualisierungen basierend auf den verknüpften Datensätzen.
 
-![Verknüpfung überprüfen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/Folie6.JPG)
+![Verknüpfung überprüfen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datens%C3%A4tze_verkn%C3%BCpfen/Folie6.JPG)
 
 ## Tipps und Tricks
 
