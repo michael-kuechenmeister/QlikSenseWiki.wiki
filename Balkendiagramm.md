@@ -9,8 +9,9 @@ Bevor Sie beginnen, stellen Sie sicher, dass:
 
 ### Schritt 1: Erstellen eines neuen Arbeitsblatts
 1. **Arbeitsblatt öffnen:** Gehen Sie in Ihrer App zur Registerkarte "Arbeitsblätter".
-2. **Neues Arbeitsblatt erstellen:** Klicken Sie auf "Neues Blatt erstellen" und geben Sie dem Arbeitsblatt einen Namen, z.B. "Verkaufsanalyse".
+2. **Neues Arbeitsblatt erstellen:** Klicken Sie auf "Neues Blatt erstellen" und geben Sie dem Arbeitsblatt einen Namen, z.B. "Mein neues Arbeitsblatt".
 3. **Arbeitsblatt öffnen:** Öffnen Sie das neue Arbeitsblatt durch Doppelklick.
+4. **Arbeitsblatt erstellen:** Klicken Sie auf "Arbeitsblatt erstellen", um Ihren neuen Arbeitsbereich zu erzeugen.
 
 ### Schritt 2: Balkendiagramm hinzufügen
 1. **Diagrammauswahl öffnen:** Klicken Sie auf das Symbol für Diagramme in der linken Seitenleiste.
@@ -18,8 +19,8 @@ Bevor Sie beginnen, stellen Sie sicher, dass:
 
 ### Schritt 3: Datenfelder zuweisen
 1. **Dimension hinzufügen:**
-   - Klicken Sie auf "Dimension hinzufügen" (x-Achse).
-   - Wählen Sie das Feld aus, das Sie als Kategorie verwenden möchten (z.B. "Produktkategorie" oder "Region").
+   - Klicken Sie auf "Dimension hinzufügen" (x-Achse)
+   - Wählen Sie das Feld aus, das Sie als Dimension verwenden möchten.
 2. **Kennzahl hinzufügen:**
    - Klicken Sie auf "Kennzahl hinzufügen" (y-Achse).
    - Wählen Sie das Feld aus, das die Werte darstellt, die Sie in den Balken vergleichen möchten (z.B. "Umsatz" oder "Menge").
@@ -27,9 +28,9 @@ Bevor Sie beginnen, stellen Sie sicher, dass:
    - Sie können an der rechten Seitenleiste unter dem Feld "Daten" weitere Dimensionen oder Kennzahlen zu ihrem Balkendiagramm hinzufügen.
 
 ### Schritt 4: Diagramm formatieren
-1. **Farben anpassen:** Klicken Sie auf "Darstellung" in der rechten Seitenleiste und wechseln Sie in den Unterpunkt "Farben". 
+1. **Farben anpassen:** Klicken Sie auf "Darstellung" in der rechten Seitenleiste und wechseln Sie in den Unterpunkt "Farben und Legende". Stellen Sie nun den Regler von "Automatisch" auf "Benutzerdefiniert" um. Hier können Sie nun dem Balkendiagramm entweder eine Farbe, Farben nach Dimensionen, Farben nach Kennzahlen oder Farben nach Formeln zuweisen. 
 2. **Achsen konfigurieren:** Unter "X-Achse und Y-Achse" können Sie die Darstellung der x- und y-Achse anpassen, z.B. Beschriftungen hinzufügen oder die Achsenbeschriftungen drehen.
-3. **Designs:** Unter dem Punkt "Designs" können Sie bspw. die Ausrichtung der Bars anpassen und weitere Einstellungen vornehmen.
+3. **Designs:** Unter dem Punkt "Präsentation" können Sie bspw. die Ausrichtung der Bars anpassen, die Scroll-Leiste anpassen, den Gitternetz-Zeilenabstand bestimmen oder Wertebezeichnungen hinzufügen.
 4. **Titel:** Fügen Sie unter dem Punkt "Allgemein" einen Titel, Untertitel und/oder eine Fußnote für Ihr Diagramm hinzu.
 
 ### Schritt 5: Diagramm speichern und anzeigen
