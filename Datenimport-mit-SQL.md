@@ -47,8 +47,16 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 2. Wählen Sie ggf. einen Besitzer (Owner) der Tabellen, die Sie visualisieren möchten.
 3. Wählen Sie Ihre Tabellen aus, wovon Sie die Daten wünschen.
 4. Klicken Sie auf "Weiter" bzw. "Add data".
+5. Klicken Sie auf "Daten laden".
 
 ![Wähle Datensätze]()
+
+### Schritt 5: Daten visualisieren
+
+1. Wechseln Sie in den **"Arbeitsblatt"**-Modus.
+2. Erstellen Sie auf Ihrem Arbeitsblatt die ersten Diagramme und Visualisierungen basierend auf den importierten Daten.
+
+![Daten visualisieren](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport/Folie6.JPG)
 
 ## Häufige Probleme und Lösungen
 
