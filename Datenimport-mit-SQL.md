@@ -30,7 +30,7 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 ### Schritt 3: Auswahl der Datenquelle
 1. Wählen Sie aus den Ihnen vorgeschlagenen Verbindungen die passende aus.
 
-![Daten hinzufügen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport/Folie2.JPG)
+![Daten hinzufügen]()
 
 ## Häufige Probleme und Lösungen
 
