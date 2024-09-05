@@ -28,9 +28,17 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 ![Daten hinzufügen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport/Folie2.JPG)
 
 ### Schritt 3: Auswahl der Datenquelle
-1. Wählen Sie aus den Ihnen vorgeschlagenen Verbindungen die passende aus.
+1. Wählen Sie aus den vorgeschlagenen Verbindungen die passende aus. 
 
 ![Daten hinzufügen]()
+
+## Schritt 4: Verbindung zur SQL-Datenbank herstellen
+1. Gib die Verbindungsdaten ein:
+   - Servername: `my-database-server.com`
+   - Port: `5432`
+   - Benutzername: `meinBenutzername`
+   - Passwort: `meinPasswort`
+2. Klicke auf "Erstellen", um die Verbindung zu erzeugen.
 
 ## Häufige Probleme und Lösungen
 
