@@ -1,1 +1,39 @@
-# a
+Willkommen zu unserer Anleitung zum Datenimport mit SQL in QlikSense! 
+Um mit QlikSense arbeiten zu können, müssen Sie zunächst Ihre Daten in das System importieren. Diese Anleitung zeigt Ihnen Schritt für Schritt, wie das mit einer SQL-Datenbank funktioniert.
+
+## Voraussetzungen
+
+Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folgendes haben:
+
+- Zugriff auf QlikSense.
+- Zugriff auf eine SQL-Datenbank (z.B. MySQL, PostgreSQL)
+- Grundkenntnisse in der Navigation von QlikSense.
+
+## Schritt-für-Schritt Anleitung
+
+### Schritt 1: QlikSense öffnen und neue App erstellen
+
+1. Melden Sie sich bei QlikSense an.
+2. Klicken Sie auf **"Neue App erstellen"**.
+3. Geben Sie Ihrer App einen Namen.
+4. Klicken Sie auf **"Erstellen"**.
+
+![App erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport/Folie1.JPG)
+
+### Schritt 2: Verbindung zur SQL-Datenbank herstellen
+
+## Häufige Probleme und Lösungen
+
+### Problem: Fehler bei der Verbindung
+
+- **Lösung:** Überprüfe die eingegebenen Verbindungsdaten und prüfe, ob die Datenbank erreichbar ist.
+
+### Problem: SQL-Syntaxfehler
+
+- **Lösung:** Überprüfe die Abfrage auf Tippfehler oder falsche Tabellen-/Spaltennamen.
+
+## Schlussbemerkung
+
+Der Datenimport in QlikSense ist ein wichtiger erster Schritt, um Ihre Daten zu analysieren und wertvolle Erkenntnisse zu gewinnen. Wenn Sie den oben beschriebenen Schritten folgen, sollte der Prozess reibungslos verlaufen.
+
+Viel Erfolg mit Ihren Datenanalysen in QlikSense!
