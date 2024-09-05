@@ -27,6 +27,11 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 
 ![Daten hinzufügen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport/Folie2.JPG)
 
+### Schritt 3: Auswahl der Datenquelle
+1. Wählen Sie aus den Ihnen vorgeschlagenen Verbindungen die passende aus.
+
+![Daten hinzufügen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport/Folie2.JPG)
+
 ## Häufige Probleme und Lösungen
 
 ### Problem: Fehler bei der Verbindung
