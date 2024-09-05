@@ -20,7 +20,12 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 
 ![App erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport/Folie1.JPG)
 
-### Schritt 2: Verbindung zur SQL-Datenbank herstellen
+### Schritt 2: Daten importieren
+1. Öffnen Sie die neu erstellte App.
+2. Wechseln Sie in den Dateimanager.
+3. Klicken Sie auf **"Daten hinzufügen"**.
+
+![Daten hinzufügen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport/Folie2.JPG)
 
 ## Häufige Probleme und Lösungen
 
