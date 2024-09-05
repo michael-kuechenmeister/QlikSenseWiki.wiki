@@ -32,7 +32,7 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 
 ![Daten hinzufügen]()
 
-## Schritt 4: Verbindung zur SQL-Datenbank herstellen
+### Schritt 4: Verbindung zur SQL-Datenbank herstellen
 1. Gib die Verbindungsdaten ein:
    - Servername: `my-database-server.com`
    - Port: `5432`
