@@ -30,7 +30,7 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 ### Schritt 3: Auswahl der Datenquelle
 1. Wählen Sie aus den vorgeschlagenen Verbindungen die passende aus. 
 
-![Daten hinzufügen]()
+![Datenquelle auswählen]()
 
 ### Schritt 4: Verbindung zur SQL-Datenbank herstellen
 1. Geben Sie Ihre Verbindungsdaten ein:
@@ -39,6 +39,14 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
    - Benutzername: `meinBenutzername`
    - Passwort: `meinPasswort`
 2. Klicken Sie auf "Erstellen", um die Verbindung zu erzeugen.
+
+![Verbindungsdaten]()
+
+### Schritt 5: Datenbank und Tabellen wählen
+1. Wählen Sie Ihre Datenbank aus dem DropDown-Menü aus, wovon Sie Ihre Daten wünschen.
+2. Wählen Sie ggf. einen Besitzer (Owner) der Tabellen, die Sie visualisieren möchten.
+3. Wählen Sie Ihre Tabellen aus, wovon Sie die Daten wünschen.
+4. Klicken Sie auf "Weiter" bzw. "Add data".
 
 ## Häufige Probleme und Lösungen
 
