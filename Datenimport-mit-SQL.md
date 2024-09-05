@@ -48,6 +48,8 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 3. Wählen Sie Ihre Tabellen aus, wovon Sie die Daten wünschen.
 4. Klicken Sie auf "Weiter" bzw. "Add data".
 
+![Wähle Datensätze]()
+
 ## Häufige Probleme und Lösungen
 
 ### Problem: Fehler bei der Verbindung
