@@ -30,7 +30,7 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 ### Schritt 3: Auswahl der Datenquelle
 1. Wählen Sie aus den vorgeschlagenen Verbindungen die passende aus. 
 
-![Datenquelle auswählen]()
+![Datenquelle auswählen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport_sql/Folie23.JPG)
 
 ### Schritt 4: Verbindung zur SQL-Datenbank herstellen
 1. Geben Sie Ihre Verbindungsdaten ein:
@@ -40,7 +40,7 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
    - Passwort: `meinPasswort`
 2. Klicken Sie auf "Erstellen", um die Verbindung zu erzeugen.
 
-![Verbindungsdaten](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport_sql/Folie23.JPG)
+![Verbindungsdaten](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport_sql/Folie24.JPG)
 
 ### Schritt 5: Datenbank und Tabellen wählen
 1. Wählen Sie Ihre Datenbank aus dem DropDown-Menü aus, wovon Sie Ihre Daten wünschen.
@@ -49,14 +49,15 @@ Bevor Sie mit dem Datenimport beginnen, stellen Sie bitte sicher, dass Sie Folge
 4. Klicken Sie auf "Weiter" bzw. "Add data".
 5. Klicken Sie auf "Daten laden".
 
-![Wähle Datensätze](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport_sql/Folie24.JPG)
+![Wähle Datensätze](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport_sql/Folie25.JPG)
+![Daten laden](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport/Folie5.JPG)
 
 ### Schritt 5: Daten visualisieren
 
 1. Wechseln Sie in den **"Arbeitsblatt"**-Modus.
 2. Erstellen Sie auf Ihrem Arbeitsblatt die ersten Diagramme und Visualisierungen basierend auf den importierten Daten.
 
-![Daten visualisieren](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport_sql/Folie25.JPG)
+![Daten visualisieren](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/datenimport/Folie6.JPG)
 
 ## Häufige Probleme und Lösungen
 
