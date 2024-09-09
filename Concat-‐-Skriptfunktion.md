@@ -1,1 +1,8 @@
-#
+Die Concat-Funktion in QlikSense wird verwendet, um mehrere Werte aus einem Datensatz in einem einzelnen String zusammenzuführen. Diese Funktion kann nützlich sein, wenn Sie beispielsweise alle Werte einer Spalte zu einer zusammenhängenden Liste kombinieren möchten. In dieser Anleitung zeigen wir Ihnen Schritt für Schritt, wie Sie die Concat-Funktion anwenden.
+
+## Was ist die Concat-Funktion?
+Die Concat-Funktion kombiniert Werte aus mehreren Zeilen einer Tabelle zu einem einzelnen Textstring. Sie kann mit einem Trennzeichen (z. B. einem Komma oder Semikolon) verwendet werden, um die Werte zu trennen.
+
+```sql
+Concat(feldname, [trennzeichen], [sortierung])
+```
