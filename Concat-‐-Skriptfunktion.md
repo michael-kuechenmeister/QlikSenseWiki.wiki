@@ -26,3 +26,5 @@ Das resultierende Ergebnis ist dann:
 Apfel, Banane, Orange
 ```
 Aus dem Feld mit dem Namen `Produkt` werden alle Strings entnommen und mittels dem Trennzeichen `,` getrennt. Außerdem werden die einzelnen Strings anhand des Feldes `ID` sortiert.
+
+## Schritt-für-Schritt Anleitung
