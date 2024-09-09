@@ -16,3 +16,12 @@ ID | Produkt
 1 | Apfel
 2 | Banane
 3 | Orange 
+
+Möchten Sie nun alle Produkte in einem String zusammenführen, können Sie die Concat-Funktion dafür verwenden:
+```sql
+Concat(Produkt, ', ')
+```
+Das resultierende Ergebnis ist dann:#
+```plaintext
+Apfel, Banane, Orange
+```
