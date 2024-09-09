@@ -9,3 +9,10 @@ Concat(feldname, [trennzeichen], [sortierung])
 - feldname: Das Feld, dessen Werte Sie zusammenführen möchten.
 - trennzeichen (optional): Ein Zeichen, das zwischen den Werten eingefügt wird (z. B. , oder ;).
 - sortierung (optional): Ein numerischer Ausdruck, um die Reihenfolge der Werte zu bestimmen.
+
+Angenommen Sie haben eine Tabelle mit den folgenden Werten:
+ID | Produkt
+-------- | --------
+1 | Apfel
+2 | Banane
+3 | Orange 
