@@ -19,9 +19,10 @@ ID | Produkt
 
 Möchten Sie nun alle Produkte in einem String zusammenführen, können Sie die Concat-Funktion dafür verwenden:
 ```sql
-Concat(Produkt, ', ')
+Concat(Produkt, ', ', ID)
 ```
-Das resultierende Ergebnis ist dann:#
+Das resultierende Ergebnis ist dann:
 ```plaintext
 Apfel, Banane, Orange
 ```
+Aus dem Feld mit dem Namen `Produkt` werden alle Strings entnommen und mittels dem Trennzeichen `,` getrennt. Außerdem werden die einzelnen Strings anhand des Feldes `ID` sortiert.
