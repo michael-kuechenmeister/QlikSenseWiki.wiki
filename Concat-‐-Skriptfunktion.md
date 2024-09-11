@@ -30,6 +30,32 @@ Aus dem Feld mit dem Namen `Produkt` werden alle Strings entnommen und mittels d
 ## Schritt-für-Schritt Anleitung
 
 ## Schritt 1: Daten laden
-
 1. Öffnen Sie QlikSense und erstellen Sie eine neue App oder öffnen Sie eine bestehende App.
-2. Gehen Sie zum Daten-Manager und laden Sie eine Tabelle (siehe [Datenimport mit Datenmanager](Datenimport mit Datenmanager)). 
+2. Gehen Sie zum Daten-Manager und laden Sie eine Tabelle [Datenimport mit Datenmanager](Datenimport mit Datenmanager). In diesem Beispiel nehmen wir eine Tabelle names TeamData mit den folgenden spalten an:
+- SalesGroup (z. B. North, South, etc.)
+- Team (z. B. Team A, Team B, etc.)
+
+Sie können diese Daten auch manuell über die Funktion `Inline Load` über den Dateneditor hinzufügen:
+```sql
+LOAD * INLINE [
+SalesGroup, Team
+North, Team A
+North, Team B
+South, Team C
+South, Team D
+South, Team E
+];
+```
+
+## Schritt 2: Concat-Funktion im Skript anwenden
+1. Gehen Sie zum Dateneditor und bearbeiten Sie ihr Skript.
+2. Laden Sie die Daten mit der `Concat`-Funktion:
+```sql
+Load SalesGroup,
+     Concat(Team, ', ') as Concat_Team
+Resident TeamData
+Group By SalesGroup;
+```
+Dieses Skript kombiniert alle Teams, die der gleichen SalesGroup angehören, in einer neuen Spalte namens Concat_Team.
+3. Klicken Sie auf `Daten laden`, um das Skript auszuführen.
+
