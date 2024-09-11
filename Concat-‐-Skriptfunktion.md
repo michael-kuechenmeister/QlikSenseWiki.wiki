@@ -28,3 +28,8 @@ Apfel, Banane, Orange
 Aus dem Feld mit dem Namen `Produkt` werden alle Strings entnommen und mittels dem Trennzeichen `,` getrennt. Außerdem werden die einzelnen Strings anhand des Feldes `ID` sortiert.
 
 ## Schritt-für-Schritt Anleitung
+
+## Schritt 1: Daten laden
+
+1. Öffnen Sie QlikSense und erstellen Sie eine neue App oder öffnen Sie eine bestehende App.
+2. Gehen Sie zum Daten-Manager und laden Sie eine Tabelle (siehe [Datenimport mit Datenmanager](Datenimport mit Datenmanager)). 
