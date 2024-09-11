@@ -61,6 +61,7 @@ Dieses Skript kombiniert alle Teams, die der gleichen SalesGroup angehören, in 
 
 ## Schritt 3: Ergebnis überprüfen
 1. Gehen Sie zurück zum Datenmanager und prüfen Sie die neu erstellte Tabelle. Sie sollten nun eine Tabelle auffinden, in der die Spalte `Concat_Team` alle Teams in einer SalesGroup kombiniert:
+
 SalesGroup | Concat_Team
 -------- | --------
 North | Team A, Team B
