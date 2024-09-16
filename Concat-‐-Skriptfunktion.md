@@ -56,6 +56,7 @@ West|Theta|01/12/2013|23000
 ```
 
 3.1. Wechseln Sie hierzu zum Dateieditor
+
 ![Dateneditor](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/concat/Folie26.JPG?raw=true)
 
 3.2. Erstellen Sie einen neuen Abschnitt
@@ -65,10 +66,13 @@ West|Theta|01/12/2013|23000
 3.4. Geben Sie nun in das Textfeld ihre Tabellendaten an. 
 
 3.5. Laden Sie die Daten
+
 ![Dateneditor](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/concat/Folie27.JPG?raw=true)
 
 3.6. Wechseln Sie in den Dateimanager
+
 3.7. In der Tabellenansicht sehen Sie nun Ihre geladenen Datensätze
+
 ![Dateneditor](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/concat/Folie28.JPG?raw=true)
 
 ## Schritt 2: Concat-Funktion im Skript anwenden
