@@ -80,6 +80,7 @@ Resident TeamData
 Group By SalesGroup;
 ```
 Dieses Skript kombiniert alle Teams, die der gleichen SalesGroup angehören, in einer neuen Spalte namens Concat_Team.
+
 4. Klicken Sie auf `Daten laden`, um das Skript auszuführen.
 
 ## Schritt 3: Ergebnis überprüfen
