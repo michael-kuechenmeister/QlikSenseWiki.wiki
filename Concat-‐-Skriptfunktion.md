@@ -59,8 +59,11 @@ West|Theta|01/12/2013|23000
 ![Dateneditor](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/concat/Folie26.JPG?raw=true)
 
 3.2. Erstellen Sie einen neuen Abschnitt
+
 3.3. Geben Sie ihrem Abschnitt einen Namen
+
 3.4. Geben Sie nun in das Textfeld ihre Tabellendaten an. 
+
 3.5. Laden Sie die Daten
 ![Dateneditor](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/concat/Folie27.JPG?raw=true)
 
