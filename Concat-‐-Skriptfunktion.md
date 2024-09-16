@@ -74,6 +74,7 @@ West|Theta|01/12/2013|23000
 2. Bearbeiten Sie ihr Skript.
 3. Laden Sie die Daten mit der `Concat`-Funktion:
 ```sql
+concat:
 Load SalesGroup,
      Concat(Team) as Concat_Team
 Resident TeamData
