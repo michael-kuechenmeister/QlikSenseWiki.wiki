@@ -56,18 +56,17 @@ West|Theta|01/12/2013|23000
 ```
 
 3.1. Wechseln Sie hierzu zum Dateieditor
+![Dateneditor](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/concat/Folie26.JPG?raw=true)
 
 3.2. Erstellen Sie einen neuen Abschnitt
-
 3.3. Geben Sie ihrem Abschnitt einen Namen
-
 3.4. Geben Sie nun in das Textfeld ihre Tabellendaten an. 
-
 3.5. Laden Sie die Daten
+![Dateneditor](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/concat/Folie27.JPG?raw=true)
 
 3.6. Wechseln Sie in den Dateimanager
-
 3.7. In der Tabellenansicht sehen Sie nun Ihre geladenen Datensätze
+![Dateneditor](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/concat/Folie28.JPG?raw=true)
 
 ## Schritt 2: Concat-Funktion im Skript anwenden
 1. Gehen Sie zum Dateneditor
@@ -84,6 +83,8 @@ Dieses Skript kombiniert alle Teams, die der gleichen SalesGroup angehören, in 
 
 4. Klicken Sie auf `Daten laden`, um das Skript auszuführen.
 
+![Dateneditor](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/concat/Folie29.JPG?raw=true)
+
 ## Schritt 3: Ergebnis überprüfen
 Gehen Sie zurück zum Datenmanager und prüfen Sie die neu erstellte Tabelle. Sie sollten nun eine Tabelle auffinden, in der die Spalte `Concat_Team` alle Teams in einer SalesGroup kombiniert:
 
@@ -91,3 +92,5 @@ SalesGroup | Concat_Team
 -------- | --------
 North | Team A, Team B
 South | Team C, Team D, Team E
+
+![Dateneditor](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/concat/Folie30.JPG?raw=true)
