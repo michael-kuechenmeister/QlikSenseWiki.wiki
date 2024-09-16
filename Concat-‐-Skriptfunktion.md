@@ -35,7 +35,7 @@ Aus dem Feld mit dem Namen `Produkt` werden alle Strings entnommen und mittels d
 - SalesGroup (z. B. North, South, etc.)
 - Team (z. B. Team A, Team B, etc.)
 
-Sie können diese Daten auch manuell über die Funktion `Inline Load` über den Dateneditor hinzufügen:
+3. Sie können diese Daten auch manuell über die Funktion `Inline Load` über den Dateneditor hinzufügen:
 ```sql
 LOAD * INLINE [
 SalesGroup, Team
@@ -47,20 +47,35 @@ South, Team E
 ];
 ```
 
+3.1. Wechseln Sie hierzu zum Dateieditor
+
+3.2. Erstellen Sie einen neuen Abschnitt
+
+3.3. Geben Sie ihrem Abschnitt einen Namen
+
+3.4. Geben Sie nun in das Textfeld ihre Tabellendaten an. 
+
+3.5. Laden Sie die Daten
+
+3.6. Wechseln Sie in den Dateimanager
+
+3.7. In der Tabellenansicht sehen Sie nun Ihre geladenen Datensätze
+
 ## Schritt 2: Concat-Funktion im Skript anwenden
-1. Gehen Sie zum Dateneditor und bearbeiten Sie ihr Skript.
-2. Laden Sie die Daten mit der `Concat`-Funktion:
+1. Gehen Sie zum Dateneditor
+2. Bearbeiten Sie ihr Skript.
+3. Laden Sie die Daten mit der `Concat`-Funktion:
 ```sql
 Load SalesGroup,
-     Concat(Team, ', ') as Concat_Team
+     Concat(Team) as Concat_Team
 Resident TeamData
 Group By SalesGroup;
 ```
 Dieses Skript kombiniert alle Teams, die der gleichen SalesGroup angehören, in einer neuen Spalte namens Concat_Team.
-3. Klicken Sie auf `Daten laden`, um das Skript auszuführen.
+4. Klicken Sie auf `Daten laden`, um das Skript auszuführen.
 
 ## Schritt 3: Ergebnis überprüfen
-1. Gehen Sie zurück zum Datenmanager und prüfen Sie die neu erstellte Tabelle. Sie sollten nun eine Tabelle auffinden, in der die Spalte `Concat_Team` alle Teams in einer SalesGroup kombiniert:
+Gehen Sie zurück zum Datenmanager und prüfen Sie die neu erstellte Tabelle. Sie sollten nun eine Tabelle auffinden, in der die Spalte `Concat_Team` alle Teams in einer SalesGroup kombiniert:
 
 SalesGroup | Concat_Team
 -------- | --------
