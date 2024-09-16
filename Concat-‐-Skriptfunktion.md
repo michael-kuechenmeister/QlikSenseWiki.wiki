@@ -33,18 +33,26 @@ Aus dem Feld mit dem Namen `Produkt` werden alle Strings entnommen und mittels d
 1. Öffnen Sie QlikSense und erstellen Sie eine neue App oder öffnen Sie eine bestehende App.
 2. Gehen Sie zum Daten-Manager und laden Sie eine Tabelle [Datenimport mit Datenmanager](Datenimport mit Datenmanager). In diesem Beispiel nehmen wir eine Tabelle names TeamData mit den folgenden spalten an:
 - SalesGroup (z. B. North, South, etc.)
-- Team (z. B. Team A, Team B, etc.)
+- Team (z. B. Alpha, Beta, etc.)
+- Date (z.B. 01/05/2013)
+- Amount (z.B. 20000)
 
 3. Sie können diese Daten auch manuell über die Funktion `Inline Load` über den Dateneditor hinzufügen:
 ```sql
-LOAD * INLINE [
-SalesGroup, Team
-North, Team A
-North, Team B
-South, Team C
-South, Team D
-South, Team E
-];
+TeamData:
+
+LOAD * inline [
+SalesGroup|Team|Date|Amount
+East|Gamma|01/05/2013|20000
+East|Gamma|02/05/2013|20000
+West|Zeta|01/06/2013|19000
+East|Alpha|01/07/2013|25000
+East|Delta|01/08/2013|14000
+West|Epsilon|01/09/2013|17000
+West|Eta|01/10/2013|14000
+East|Beta|01/11/2013|20000
+West|Theta|01/12/2013|23000
+] (delimiter is '|');
 ```
 
 3.1. Wechseln Sie hierzu zum Dateieditor
