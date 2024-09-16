@@ -31,7 +31,7 @@ Aus dem Feld mit dem Namen `Produkt` werden alle Strings entnommen und mittels d
 
 ## Schritt 1: Daten laden
 1. Öffnen Sie QlikSense und erstellen Sie eine neue App oder öffnen Sie eine bestehende App.
-2. Gehen Sie zum Daten-Manager und laden Sie eine Tabelle [Datenimport mit Datenmanager](Datenimport mit Datenmanager). In diesem Beispiel nehmen wir eine Tabelle names TeamData mit den folgenden spalten an:
+2. Gehen Sie zum Daten-Manager und laden Sie eine Tabelle [Datenimport](Datenimport). In diesem Beispiel nehmen wir eine Tabelle names TeamData mit den folgenden spalten an:
 - SalesGroup (z. B. North, South, etc.)
 - Team (z. B. Alpha, Beta, etc.)
 - Date (z.B. 01/05/2013)
