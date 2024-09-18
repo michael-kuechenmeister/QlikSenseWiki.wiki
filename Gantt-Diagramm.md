@@ -23,4 +23,41 @@ Projekt D | 15.01.2024 | 29.01.2024 | 14
 ## Schritt-für-Schritt Anleitung
 
 ### Schritt 1: Master Elemente hinzufügen
+1. Klicken Sie an der linken Seitenleiste auf `Master-Elemente`.
+2. Öffnen Sie im Menü den Reiter `Kennzahlen` und klicken Sie auf `Neu erstellen`.
+3. Geben sie der ersten Kennzahl den Namen Start
+4. Fügen Sie als Formel `min(Startdatum)` ein. Das Attribut `Startdatum` bezieht sich dabei auf die Tabellenspalte, in der das Datum für den Projektstart vermerkt ist.
+5. Geben Sie der Kennzahl eine Farbe.
+6. Klicken Sie auf `Speichern`.
+7. Wiederholen Sie die Schritte 2 - 6 mit der Kennzahl `Projektdauer`.
+   - Vergeben Sie den Namen `Projektdauer` für diese Kennzahl.
+   - Fügen Sie als Formel `sum(Dauer)` ein. Das Attribut `Dauer` bezieht sich dabei auf die Tabellenspalte, in der die Projektdauer als Zahl angegeben ist.
+
+### Schritt 2: Balkendiagramm hinzufügen
+1. Klicken Sie auf das Symbol für Diagramme in der linken Seitenleiste.
+2. Suchen Sie "Balkediagramm" in der Seitenleiste
+3. Ziehen Sie das Balkendiagramm-Symbol aus der Seitenleiste auf das Arbeitsblatt.
+
+### Schritt 3: Datenfelder zuweisen
+1. Dimension hinzufügen:
+   - Klicken Sie auf "Dimension hinzufügen" (x-Achse).
+   - Wählen Sie das Feld aus, das Sie als Dimension verwenden möchten. In unserem Beispiel ist es das Feld `Projekt`.
+
+2. Kennzahl hinzufügen:
+   - Klicken Sie auf "Kennzahl hinzufügen" (y-Achse).
+   - Wählen Sie das Feld aus, das Sie als Kennzahl verwenden möchten. In unseren Beispiel ist es das in Schritt 1 erzeugte Master-Feld `Start`.
+
+3. Weitere Kennzahl hinzufügen:
+   - Klicken Sie auf "Daten" in der rechten Seitenleiste und suchen Sie den Reiter "Kennzahlen".
+   - Fügen Sie eine weiteres Feld als Kennzahl hinzu, welches die Dauer des jeweiligen Projektes angibt. In unserem Beispiel ist es das Feld `Projektdauer`. 
+
+### Schritt 4: Achsen und Formatierung anpassen
+1. Formatierung der Kennzahl Start:
+   - Deaktivieren Sie die Formatierung der Master-Kennzahl.
+   - Wählen Sie als Zahlenformat `Datum`. Sie können außerdem im folgenden Drop-Down-Menü eine spezifischere Angabe über das Datumformat machen.
+
+2. Formatierung des Balkendiagramms zu einem Gantt-Diagramm
+   - Wechseln Sie in der rechten Seitenleiste in das Menü "Darstellung" und weiter in das Untermenü "Präsentation".
+   - Ändern Sie die Darstellung der Balken in `Gestapelt` und `Horizontal`.
+
 
