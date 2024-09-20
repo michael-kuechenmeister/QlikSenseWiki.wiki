@@ -60,4 +60,21 @@ Projekt D | 15.01.2024 | 29.01.2024 | 14
    - Wechseln Sie in der rechten Seitenleiste in das Menü "Darstellung" und weiter in das Untermenü "Präsentation".
    - Ändern Sie die Darstellung der Balken in `Gestapelt` und `Horizontal`.
 
+3. Farben anpassen
+   - Wechseln Sie in der rechten Seitenleiste in das Menü "Darstellung" und weiter in das Untermenü "Farben und Legende".
+   - Legen Sie `Farben` von `Automatisch` auf `Benutzerdefiniert` fest.
+   - Wählen Sie auf dem Drop-Down-Menü `Mehrfarbig` aus.
+   - Wählen Sie unter dem Menüpunkt `Bibliotheksfarben verwenden` den Wert `Kennzahl` fest.
 
+4. X-Achse anpassen
+   - Wechseln Sie in der rechten Seitenleiste in das Menü "Darstellung" und weiter in das Untermenü "X-Achse".
+   - Ändern Sie den Punkt `Abschnitt` auf Benutzerdefiniert.
+   - Wählen Sie im Drop-Down-Menü `Min./Max.` aus.
+   - Geben Sie im Textfeld `Min` die Formel `=min(Startdatum)` an. Das Attribut Startdatum bezieht sich dabei auf die Spalte aus Ihrem Datensatz, worin sich das Startdatum der Projekte befindet.
+   - Geben Sie im Textfeld `Max` die Formel `=max(Enddatum)` an. Das Attribut Enddatum bezieht sich dabei auf die Spalte aus Ihrem Datensatz, worin sich das Enddatum der Projekte befindet.
+
+5. Sortierung anpassen
+   - Wechseln Sie in der rechten Seitenleiste in das Menü "Sortieren" und achten Sie darauf, dass das Feld, wo ihre Bezeichnungen für das Projekt enthalten sind an erster Stelle stehen.
+
+6. Wertebezeichnungen aktivieren
+   - Wechseln Sie in der rechten Seitenleiste in das Menü "Darstellung" und schalten Sie die Wertebezeichnungen an.
