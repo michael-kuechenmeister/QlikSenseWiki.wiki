@@ -78,3 +78,20 @@ Projekt D | 15.01.2024 | 29.01.2024 | 14
 
 6. Wertebezeichnungen aktivieren
    - Wechseln Sie in der rechten Seitenleiste in das Menü "Darstellung" und schalten Sie die Wertebezeichnungen an.
+
+## Tipps und Tricks
+
+1. **Kann ich das Enddatum statt der Dauer verwenden?**
+Ja, Sie können das Enddatum verwenden. In diesem Fall müssen Sie die Dauer berechnen, indem Sie das Enddatum vom Startdatum abziehen.
+
+2. **Wie kann ich die Balken in Bezug auf den Zeitverlauf anpassen?**
+Stellen Sie sicher, dass das Startdatum und die Dauer korrekt als Messwerte definiert sind. Passen Sie bei Bedarf die Sortier- und Skalenoptionen der Achsen an.
+
+3. **Wie kann ich Meilensteine darstellen?**
+Meilensteine können als besondere Punkte oder einzelne Balken mit einer sehr kurzen Dauer dargestellt werden, beispielsweise durch eine farbliche Unterscheidung.
+
+## Schlussbemerkung
+
+Dieses Tutorial dient Ihnen als Anleitung, um aus einem Balkendiagramm ein Gantt-Diagramm zu erzeugen. Dies kann z.B. nützlich sein, um Projektpläne oder Zeitpläne zu visualisieren.
+
+Viel Erfolg bei der Arbeit mit Ihren Gantt-Diagramm!
