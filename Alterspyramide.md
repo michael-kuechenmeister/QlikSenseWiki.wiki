@@ -19,7 +19,7 @@ Diese Tabelle stellt die Anzahl der weiblichen und männlichen Personen in den A
 3. Ziehen Sie das Balkendiagramm-Symbol aus der Seitenleiste auf das Arbeitsblatt.
 ![Balkendiagram](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/gantt-diagram/Folie34.JPG?raw=true)
 
-### Schritt 1: Datenfelder zuweisen
+### Schritt 2: Datenfelder zuweisen
 1. Dimension hinzufügen:
    - Klicken Sie auf "Dimension hinzufügen" (y-Achse).
    - Wählen Sie das Feld aus, das Sie als Dimension verwenden möchten. In unserem Beispiel ist es das Feld `Altersgruppe`, um die Altersverteilung auf der Y-Achse darzustellen.
@@ -38,3 +38,9 @@ Das negative Vorzeichen bei dieser Formel bewirkt, dass die Balken für die Män
 ```sql
 sum(if(Geschlecht = 'Weiblich', Anzahl))
 ```
+
+4. Bezeichnung der Kennzahlen ändern:
+   - Wechseln Sie wieder an der rechten Bearbeitungsseitenleiste für das Balkendiagramm in den Reiter `Daten` und ändern Sie die Bezeichnung für die Kennzahlen jeweils auf 'männlich' oder 'weiblich'
+
+### Schritt 3: Diagramm anpassen
+- Wechseln Sie an der rechten Bearbeitungsseitenleiste für das Balkendiagramm in den Reiter `Darstellung` und öffnen Sie das Menü `Präsentation`. Achten Sie darauf, dass das Balkendiagramm `Gruppiert` dargestellt wird.
