@@ -9,4 +9,32 @@ Altersgruppe | Geschlecht | Anzahl
 5-9 Jahre | Männlich | 520
 5-9 Jahre | Weiblich | 510
 
+Diese Tabelle stellt die Anzahl der weiblichen und männlichen Personen in den Altersgruppen von 0-4 Jahren und 5-9 Jahren dar.
+
 ## Schritt-für-Schritt Anleitung
+
+### Schritt 1: Balkendiagramm hinzufügen
+1. Klicken Sie auf das Symbol für Diagramme in der linken Seitenleiste.
+2. Suchen Sie "Balkediagramm" in der Seitenleiste
+3. Ziehen Sie das Balkendiagramm-Symbol aus der Seitenleiste auf das Arbeitsblatt.
+![Balkendiagram](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/gantt-diagram/Folie34.JPG?raw=true)
+
+### Schritt 1: Datenfelder zuweisen
+1. Dimension hinzufügen:
+   - Klicken Sie auf "Dimension hinzufügen" (y-Achse).
+   - Wählen Sie das Feld aus, das Sie als Dimension verwenden möchten. In unserem Beispiel ist es das Feld `Altersgruppe`, um die Altersverteilung auf der Y-Achse darzustellen.
+
+2. Erste Kennzahl hinzufügen:
+   - Wechseln Sie an der rechten Bearbeitungsseitenleiste für das Balkendiagramm in den Reiter `Daten` und fügen Sie eine neue Formel als Kennzahl hinzu. Klicken Sie hierzu auf das `fx`-Symbol.
+   - Tragen Sie im Formeleditor nun die Formel ein, welche den ersten Teil der Alterspyramide berechnet und klicken Sie anschließend auf `Übernehmen`. In unserem Beispiel ist das die Summe aus der Spalte "Anzahl", wobei nur die Zeilen berücksichtigt werden, bei denen das Geschlecht "Männlich" eingetragen ist. Die entsprechende Formel dazu sieht demnach folgendermaßen aus:
+```sql
+-sum(if(Geschlecht = 'Männlich', Anzahl))
+```
+Das negative Vorzeichen bei dieser Formel bewirkt, dass die Balken für die Männer in der Pyramide nach links zeigen. Ein positives bzw. kein Vorzeichen bewirkt, dass die Balken rechts stehen würden. 
+
+3. Zweite Kennzahl hinzufügen:
+   - Wechseln Sie wieder an der rechten Bearbeitungsseitenleiste für das Balkendiagramm in den Reiter `Daten` und fügen Sie eine weitere neue Formel als Kennzahl hinzu. Klicken Sie hierzu wieder auf das `fx`-Symbol.
+   - Tragen Sie im Formeleditor nun die Formel ein, welche den zweiten Teil der Alterspyramide berechnet und klicken Sie anschließend auf `Übernehmen`. In unserem Beispiel ist das die Summe aus der Spalte "Anzahl", wobei nur die Zeilen berücksichtigt werden, bei denen das Geschlecht "Weiblich" eingetragen ist. Die entsprechende Formel dazu sieht demnach folgendermaßen aus:
+```sql
+sum(if(Geschlecht = 'Weiblich', Anzahl))
+```
