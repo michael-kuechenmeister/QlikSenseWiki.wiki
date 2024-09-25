@@ -44,3 +44,9 @@ sum(if(Geschlecht = 'Weiblich', Anzahl))
 
 ### Schritt 3: Diagramm anpassen
 - Wechseln Sie an der rechten Bearbeitungsseitenleiste für das Balkendiagramm in den Reiter `Darstellung` und öffnen Sie das Menü `Präsentation`. Achten Sie darauf, dass das Balkendiagramm `Gruppiert` dargestellt wird.
+
+## Schlussbemerkung
+
+Dieses Tutorial dient Ihnen als Anleitung, um aus einem Balkendiagramm eine Alterspyramide zu erzeugen. Eine Alterspyramide kann beispielsweise nützlich sein, um die Altersstruktur einer Bevölkerung oder einer bestimmten Gruppe zu visualisieren und dabei die Verteilung nach Geschlecht zu vergleichen.
+
+Viel Erfolg bei der Arbeit mit Ihrer Alterspyramide!
