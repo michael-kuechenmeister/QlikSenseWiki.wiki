@@ -46,12 +46,12 @@ Projekt D | 15.01.2024 | 29.01.2024 | 14
 
 ### Schritt 3: Datenfelder zuweisen
 1. Dimension hinzufügen:
-   - Klicken Sie auf "Dimension hinzufügen" (x-Achse).
+   - Klicken Sie auf "Dimension hinzufügen" (y-Achse).
    - Wählen Sie das Feld aus, das Sie als Dimension verwenden möchten. In unserem Beispiel ist es das Feld `Projekt`.
 ![Dimension](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/gantt-diagram/Folie35.JPG?raw=true)
 
 2. Kennzahl hinzufügen:
-   - Klicken Sie auf "Kennzahl hinzufügen" (y-Achse).
+   - Klicken Sie auf "Kennzahl hinzufügen" (x-Achse).
    - Wählen Sie das Feld aus, das Sie als Kennzahl verwenden möchten. In unseren Beispiel ist es das in Schritt 1 erzeugte Master-Feld `Start`.
 ![Kennzahl](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/gantt-diagram/Folie36.JPG?raw=true)
 
