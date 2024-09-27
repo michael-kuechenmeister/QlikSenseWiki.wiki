@@ -17,7 +17,7 @@ Diese Tabelle stellt die Anzahl der weiblichen und männlichen Personen in den A
 1. Klicken Sie auf das Symbol für Diagramme in der linken Seitenleiste.
 2. Suchen Sie "Balkediagramm" in der Seitenleiste
 3. Ziehen Sie das Balkendiagramm-Symbol aus der Seitenleiste auf das Arbeitsblatt.
-![Balkendiagram](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/gantt-diagram/Folie34.JPG?raw=true)
+![Balkendiagram](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/alterspyramide/Folie34.JPG?raw=true)
 
 ### Schritt 2: Datenfelder zuweisen
 1. Dimension hinzufügen:
