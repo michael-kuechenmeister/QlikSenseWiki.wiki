@@ -23,28 +23,35 @@ Diese Tabelle stellt die Anzahl der weiblichen und männlichen Personen in den A
 1. Dimension hinzufügen:
    - Klicken Sie auf "Dimension hinzufügen" (y-Achse).
    - Wählen Sie das Feld aus, das Sie als Dimension verwenden möchten. In unserem Beispiel ist es das Feld `Altersgruppe`, um die Altersverteilung auf der Y-Achse darzustellen.
+![Dimension](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/alterspyramide/Folie44.JPG?raw=true)
 
 2. Erste Kennzahl hinzufügen:
    - Wechseln Sie an der rechten Bearbeitungsseitenleiste für das Balkendiagramm in den Reiter `Daten` und fügen Sie eine neue Formel als Kennzahl hinzu. Klicken Sie hierzu auf das `fx`-Symbol.
+![Funktion](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/alterspyramide/Folie45.JPG?raw=true)
    - Tragen Sie im Formeleditor nun die Formel ein, welche den ersten Teil der Alterspyramide berechnet und klicken Sie anschließend auf `Übernehmen`. In unserem Beispiel ist das die Summe aus der Spalte "Anzahl", wobei nur die Zeilen berücksichtigt werden, bei denen das Geschlecht "Männlich" eingetragen ist. Die entsprechende Formel dazu sieht demnach folgendermaßen aus:
 ```sql
 -sum(if(Geschlecht = 'Männlich', Anzahl))
 ```
+![Funktionseditor](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/alterspyramide/Folie46.JPG?raw=true)
 Das negative Vorzeichen bei dieser Formel bewirkt, dass die Balken für die Männer in der Pyramide nach links zeigen. Ein positives bzw. kein Vorzeichen bewirkt, dass die Balken rechts stehen würden. 
 
 3. Zweite Kennzahl hinzufügen:
    - Wechseln Sie wieder an der rechten Bearbeitungsseitenleiste für das Balkendiagramm in den Reiter `Daten` und fügen Sie eine weitere neue Formel als Kennzahl hinzu. Klicken Sie hierzu wieder auf das `fx`-Symbol.
+![Funktion](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/alterspyramide/Folie45.JPG?raw=true)
    - Tragen Sie im Formeleditor nun die Formel ein, welche den zweiten Teil der Alterspyramide berechnet und klicken Sie anschließend auf `Übernehmen`. In unserem Beispiel ist das die Summe aus der Spalte "Anzahl", wobei nur die Zeilen berücksichtigt werden, bei denen das Geschlecht "Weiblich" eingetragen ist. Die entsprechende Formel dazu sieht demnach folgendermaßen aus:
 ```sql
 sum(if(Geschlecht = 'Weiblich', Anzahl))
 ```
+![Funktionseditor](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/alterspyramide/Folie47.JPG?raw=true)
 
 4. Bezeichnung der Kennzahlen ändern:
-   - Wechseln Sie wieder an der rechten Bearbeitungsseitenleiste für das Balkendiagramm in den Reiter `Daten` und ändern Sie die Bezeichnung für die Kennzahlen jeweils auf 'männlich' oder 'weiblich'
+   - Wechseln Sie wieder an der rechten Bearbeitungsseitenleiste für das Balkendiagramm in den Reiter `Daten` und ändern Sie die Bezeichnung für die Kennzahlen jeweils auf 'männlich' und 'weiblich'
+![Kennzahlbezeichnung](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/alterspyramide/Folie48.JPG?raw=true)
 
 ### Schritt 3: Diagramm anpassen
 - Wechseln Sie an der rechten Bearbeitungsseitenleiste für das Balkendiagramm in den Reiter `Darstellung` und öffnen Sie das Menü `Präsentation`. Achten Sie darauf, dass das Balkendiagramm `Gruppiert` dargestellt wird.
 - Sie können außerdem anpassen, ob ihre Alterspyramide vertikal oder horizontal dargestellt werden soll. In der Regel wird eine Alterspyramide immer horizontal dargestellt.
+![Darstellung](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/alterspyramide/Folie50.JPG?raw=true)
 
 ## Schlussbemerkung
 
