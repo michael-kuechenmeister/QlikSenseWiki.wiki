@@ -44,6 +44,7 @@ sum(if(Geschlecht = 'Weiblich', Anzahl))
 
 ### Schritt 3: Diagramm anpassen
 - Wechseln Sie an der rechten Bearbeitungsseitenleiste für das Balkendiagramm in den Reiter `Darstellung` und öffnen Sie das Menü `Präsentation`. Achten Sie darauf, dass das Balkendiagramm `Gruppiert` dargestellt wird.
+- Sie können außerdem anpassen, ob ihre Alterspyramide vertikal oder horizontal dargestellt werden soll. In der Regel wird eine Alterspyramide immer horizontal dargestellt.
 
 ## Schlussbemerkung
 
