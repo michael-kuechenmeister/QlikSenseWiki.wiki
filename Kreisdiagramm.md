@@ -8,3 +8,11 @@ Bevor Sie beginnen, stellen Sie sicher, dass:
    - Kategorien: Dies sind die Dimensionen, die Sie vergleichen möchten (z.B. Produktkategorien, Abteilungen, Regionen)
    - Werte: Dies sind die Messwerte, die auf die Kategorien verteilt sind (z.B. Umsatz, Anzahl der Personen, Kosten)
 
+## Daten vorbereiten
+Für dieses Tutorial verwenden wir die folgende Beispieltabelle:
+Produktkategorie| Umsatz
+------- | ----------
+Elektronik | 5000
+Bekleidung | 3000
+Möbel | 2000
+Haushaltswaren | 1000
