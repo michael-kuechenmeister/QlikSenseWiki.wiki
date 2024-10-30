@@ -8,3 +8,9 @@ Bevor Sie beginnen, stellen Sie sicher, dass:
 - Sie in QlikSense angemeldet sind.
 - Sie eine App erstellt und Daten geladen haben.
 - Ein Dashboard mit mindestens einem Diagramm haben, welches ihre Daten visualisiert
+
+## Schritt-für-Schritt Anleitung
+
+### Schritt 1: Erstellen einer neuen Story
+1. **Story erstellen:**
+   - Öffnen Sie die QlikSense Anwendung und navigieren Sie zur Registerkarte "Storytelling"
