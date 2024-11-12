@@ -53,3 +53,14 @@ Bevor Sie beginnen, stellen Sie sicher, dass:
 
 2. **Bearbeiten oder Ergänzen:**
    - Wenn neue Daten hinzugefügt werden, können Sie Ihre Snapshots aktualisieren und Ihre Story mit den aktuellsten Erkenntnissen ergänzen.
+
+
+## Häufige Probleme und Lösungen
+1. **Kann ich Snapshots nachträglich bearbeiten?**
+Nein, Snapshots sind statische Momentaufnahmen, die nicht dynamisch mit den Daten verknüpft sind. Falls Sie Änderungen am Snapshot vornehmen möchten, müssen Sie einen neuen Snapshot mit den gewünschten Daten erstellen.
+
+2. **Können Zuschauer die Story in QlikSense interaktiv beeinflussen?**
+Die Story selbst ist eine Präsentation und daher nicht interaktiv. Zuschauer können jedoch auf die zugrunde liegenden Arbeitsblätter zugreifen und diese explorativ analysieren, wenn die Berechtigungen entsprechend eingestellt sind.
+
+3. **Kann ich eine Story in eine andere App exportieren?**
+QlikSense bietet derzeit keine Funktion zum Exportieren von Storys in andere Apps. Sie können jedoch Storys als PDF exportieren oder die App selbst teilen, um die Story zugänglich zu machen.
