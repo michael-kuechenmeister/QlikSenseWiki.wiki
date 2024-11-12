@@ -44,7 +44,7 @@ Bevor Sie beginnen, stellen Sie sicher, dass:
    - Sie können Ihre Story mit zusätzlichen Bildern oder Formen ansprechender und übersichtlicher gestalten. Wechseln Sie hierzu für Formen in die Formenbibliothek und für Bilder in die Medienobjekte.
 
 
-### Schritt 3: Story veröffentlichen und teilen
+### Schritt 4: Story veröffentlichen und teilen
 1. **Story als Diashow anzeigen:**
    - Wenn die Story fertig ist, können Sie die Diashow starten, indem Sie auf "Story abspielen" klicken. Dies zeigt die Story auf dem Bildschirm als Präsentation an.
 
