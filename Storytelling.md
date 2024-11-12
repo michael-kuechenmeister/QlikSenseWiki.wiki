@@ -64,3 +64,8 @@ Die Story selbst ist eine Präsentation und daher nicht interaktiv. Zuschauer k�
 
 3. **Kann ich eine Story in eine andere App exportieren?**
 QlikSense bietet derzeit keine Funktion zum Exportieren von Storys in andere Apps. Sie können jedoch Storys als PDF exportieren oder die App selbst teilen, um die Story zugänglich zu machen.
+
+## Schlussbemerkung
+Mit dieser Anleitung sollten Sie in der Lage sein, in QlikSense eine überzeugende Datenstory zu erstellen und diese effektiv zu präsentieren. Nutzen Sie die flexiblen Anpassungsoptionen, um Ihre Daten aussagekräftig und visuell ansprechend darzustellen.
+
+Viel Erfolg bei der Arbeit in QlikSense!
