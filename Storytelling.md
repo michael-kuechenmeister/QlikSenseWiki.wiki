@@ -28,34 +28,36 @@ Bevor Sie beginnen, stellen Sie sicher, dass:
 ### Schritt 2: Erstellen einer neuen Story
 1. **Story erstellen:**
    - Navigieren Sie zur Registerkarte "Storytelling"
-![Snapshot erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie57.JPG?raw=true)
+![Story erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie57.JPG?raw=true)
 
 2. **Snapshot in die Story einfügen:**
    - Öffnen Sie die Snapshot-Bibliothek, indem Sie das kleine Kamerasymbol in der oberen Menüleiste anklicken. Hier werden Ihre bereits erstellten Snapshots aufgelistet
    - Wählen Sie einen Snapshot aus Ihrer Liste aus und platzieren Sie ihn auf der gewünschten Folie.
-![Snapshot erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie58.JPG?raw=true)
+![Snapshot einfügen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie58.JPG?raw=true)
 
 
 ### Schritt 3: Story bearbeiten und anpassen
 1. **Text und Anmerkungen hinzufügen:**
    - Verwenden Sie das Textwerkzeug, um wichtige Aussagen, Interpretationen oder Schlussfolgerungen zu den Diagrammen hinzuzufügen. Ziehen Sie die Textobjekte dazu einfach auf Ihre Folie und bearbeiten Sie diese entsprechend.
-![Snapshot erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie59.JPG?raw=true)
+![Text](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie59.JPG?raw=true)
 
 2. **Folienreihenfolge ändern:**
    - Um die Reihenfolge Ihrer Folien anzupassen, ziehen Sie diese einfach in der Folienleiste in die gewünschte Reihenfolge.
-![Snapshot erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie60.JPG?raw=true)
+![Reihenfolge](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie60.JPG?raw=true)
 
 3. **Bilder oder Formen hinzufügen:**
    - Sie können Ihre Story mit zusätzlichen Bildern oder Formen ansprechender und übersichtlicher gestalten. Wechseln Sie hierzu für Formen in die Formenbibliothek und für Bilder in die Medienobjekte.
-![Snapshot erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie61.JPG?raw=true)
-![Snapshot erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie62.JPG?raw=true)
+![Formen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie61.JPG?raw=true)
+![Bilder](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie62.JPG?raw=true)
 
 ### Schritt 4: Story veröffentlichen und teilen
 1. **Story als Diashow anzeigen:**
    - Wenn die Story fertig ist, können Sie die Diashow starten, indem Sie auf "Story abspielen" klicken. Dies zeigt die Story auf dem Bildschirm als Präsentation an.
+![Teilen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie63.JPG?raw=true)
 
 2. **Story exportieren:**
    - Wenn Sie Ihre Story bspw. mit anderen Personen teilen möchten, können Sie die Story als PowerPoint oder PDF exportieren.
+![Export](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie64.jpg?raw=true)
 
 2. **Bearbeiten oder Ergänzen:**
    - Wenn neue Daten hinzugefügt werden, können Sie Ihre Snapshots aktualisieren und Ihre Story mit den aktuellsten Erkenntnissen ergänzen.
