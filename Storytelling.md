@@ -22,27 +22,33 @@ Bevor Sie beginnen, stellen Sie sicher, dass:
    - Klicken Sie mit der linken Maustaste auf "Storytelling-Schnappschüsse".
    - Erzeugen Sie nun Ihren Snapshot, indem Sie den Punkt "Schnappschuss machen" anklicken.
    - Speichern Sie abschließend ihren Snapshot in der Bibliothek, um ihn im Storytelling nutzen zu können.
+![Snapshot erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie56.JPG?raw=true)
 
 
 ### Schritt 2: Erstellen einer neuen Story
 1. **Story erstellen:**
    - Navigieren Sie zur Registerkarte "Storytelling"
+![Snapshot erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie57.JPG?raw=true)
 
 2. **Snapshot in die Story einfügen:**
    - Öffnen Sie die Snapshot-Bibliothek, indem Sie das kleine Kamerasymbol in der oberen Menüleiste anklicken. Hier werden Ihre bereits erstellten Snapshots aufgelistet
    - Wählen Sie einen Snapshot aus Ihrer Liste aus und platzieren Sie ihn auf der gewünschten Folie.
+![Snapshot erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie58.JPG?raw=true)
 
 
 ### Schritt 3: Story bearbeiten und anpassen
 1. **Text und Anmerkungen hinzufügen:**
    - Verwenden Sie das Textwerkzeug, um wichtige Aussagen, Interpretationen oder Schlussfolgerungen zu den Diagrammen hinzuzufügen. Ziehen Sie die Textobjekte dazu einfach auf Ihre Folie und bearbeiten Sie diese entsprechend.
+![Snapshot erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie59.JPG?raw=true)
 
 2. **Folienreihenfolge ändern:**
    - Um die Reihenfolge Ihrer Folien anzupassen, ziehen Sie diese einfach in der Folienleiste in die gewünschte Reihenfolge.
+![Snapshot erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie60.JPG?raw=true)
 
 3. **Bilder oder Formen hinzufügen:**
    - Sie können Ihre Story mit zusätzlichen Bildern oder Formen ansprechender und übersichtlicher gestalten. Wechseln Sie hierzu für Formen in die Formenbibliothek und für Bilder in die Medienobjekte.
-
+![Snapshot erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie61.JPG?raw=true)
+![Snapshot erstellen](https://github.com/michael-kuechenmeister/QlikSenseWiki/blob/main/Screenshots/storytelling/Folie62.JPG?raw=true)
 
 ### Schritt 4: Story veröffentlichen und teilen
 1. **Story als Diashow anzeigen:**
