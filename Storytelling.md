@@ -11,6 +11,34 @@ Bevor Sie beginnen, stellen Sie sicher, dass:
 
 ## Schritt-für-Schritt Anleitung
 
-### Schritt 1: Erstellen einer neuen Story
+### Schritt 1: Snapshots erstellen
+1. **Story-Struktur planen:**
+   - Überlegen Sie, wie viele Folien Sie benötigen und welche Botschaften Sie vermitteln möchten. Sie könnten zum Beispiel die Folien in Einleitung, Analyse und Schlussfolgerungen gliedern.
+   - Wählen Sie ggf. einen Zustand der Visualisierung (z.B. mit angewandten Filtern) aus, um einen Fokus in Ihrer Story zu setzen.
+
+1. **Snapshot erstellen:**
+   - Wechseln Sie in Ihr Arbeitsblatt, welches die Visualisierung enthält, die Sie in Ihre Story einfügen möchten.
+   - Klicken Sie mit der rechten Maustaste auf die gewünschte Visualisierung.
+   - Klicken Sie mit der linken Maustaste auf "Storytelling-Schnappschüsse".
+   - Erzeugen Sie nun Ihren Snapshot, indem Sie den Punkt "Schnappschuss machen" anklicken.
+   - Speichern Sie abschließend ihren Snapshot in der Bibliothek, um ihn im Storytelling nutzen zu können.
+
+
+### Schritt 2: Erstellen einer neuen Story
 1. **Story erstellen:**
-   - Öffnen Sie die QlikSense Anwendung und navigieren Sie zur Registerkarte "Storytelling"
+   - Navigieren Sie zur Registerkarte "Storytelling"
+
+2. **Snapshot in die Story einfügen:**
+   - Öffnen Sie die Snapshot-Bibliothek, indem Sie das kleine Kamerasymbol in der oberen Menüleiste anklicken. Hier werden Ihre bereits erstellten Snapshots aufgelistet
+   - Wählen Sie einen Snapshot aus Ihrer Liste aus und platzieren Sie ihn auf der gewünschten Folie.
+
+
+### Schritt 3: Story bearbeiten und anpassen
+1. **Text und Anmerkungen hinzufügen:**
+   - Verwenden Sie das Textwerkzeug, um wichtige Aussagen, Interpretationen oder Schlussfolgerungen zu den Diagrammen hinzuzufügen. Ziehen Sie die Textobjekte dazu einfach auf Ihre Folie und bearbeiten Sie diese entsprechend.
+
+2. **Folienreihenfolge ändern:**
+   - Um die Reihenfolge Ihrer Folien anzupassen, ziehen Sie diese einfach in der Folienleiste in die gewünschte Reihenfolge.
+
+3. **Bilder oder Formen hinzufügen:**
+   - Sie können Ihre Story mit zusätzlichen Bildern oder Formen ansprechender und übersichtlicher gestalten. Wechseln Sie hierzu für Formen in die Formenbibliothek und für Bilder in die Medienobjekte.
