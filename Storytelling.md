@@ -42,3 +42,14 @@ Bevor Sie beginnen, stellen Sie sicher, dass:
 
 3. **Bilder oder Formen hinzufügen:**
    - Sie können Ihre Story mit zusätzlichen Bildern oder Formen ansprechender und übersichtlicher gestalten. Wechseln Sie hierzu für Formen in die Formenbibliothek und für Bilder in die Medienobjekte.
+
+
+### Schritt 3: Story veröffentlichen und teilen
+1. **Story als Diashow anzeigen:**
+   - Wenn die Story fertig ist, können Sie die Diashow starten, indem Sie auf "Story abspielen" klicken. Dies zeigt die Story auf dem Bildschirm als Präsentation an.
+
+2. **Story exportieren:**
+   - Wenn Sie Ihre Story bspw. mit anderen Personen teilen möchten, können Sie die Story als PowerPoint oder PDF exportieren.
+
+2. **Bearbeiten oder Ergänzen:**
+   - Wenn neue Daten hinzugefügt werden, können Sie Ihre Snapshots aktualisieren und Ihre Story mit den aktuellsten Erkenntnissen ergänzen.
